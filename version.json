@@ -1,0 +1,31 @@
+{
+ "web": {
+  "version": "1.2.0",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.2.0.zip",
+  "minApk": 3,
+  "notes": [
+   "Cửa hàng: cá con, 6 loại thức ăn, rương trang bị",
+   "Tiến hóa: Cá con → Cá lớn → Ngư Long, đổi hình dạng",
+   "5 loài cá: Bống, Chép, Thần Tiên, Nóc, Kiếm",
+   "Trang bị Mũ, Giáp, Vũ khí, Bùa, Cánh với 6 cấp màu, cá mặc có viền sáng",
+   "Đánh boss: 3 bản đồ × 3 cấp, đội 6 cá, kỹ năng theo hệ, rớt đồ, thể lực",
+   "Nhạc nền Underwater Fantasy, âm thanh trận đánh và biểu tượng mới"
+  ],
+  "date": "2026-12-08"
+ },
+ "apk": {
+  "code": 3,
+  "name": "1.2",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/Ngu-Long.apk",
+  "size": "8 MB",
+  "force": false,
+  "notes": [
+   "Cửa hàng: cá con, 6 loại thức ăn, rương trang bị",
+   "Tiến hóa: Cá con → Cá lớn → Ngư Long, đổi hình dạng",
+   "5 loài cá: Bống, Chép, Thần Tiên, Nóc, Kiếm",
+   "Trang bị Mũ, Giáp, Vũ khí, Bùa, Cánh với 6 cấp màu, cá mặc có viền sáng",
+   "Đánh boss: 3 bản đồ × 3 cấp, đội 6 cá, kỹ năng theo hệ, rớt đồ, thể lực",
+   "Nhạc nền Underwater Fantasy, âm thanh trận đánh và biểu tượng mới"
+  ]
+ }
+}
