@@ -1,37 +1,36 @@
 {
  "web": {
-  "version": "1.3.1",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.3.1.zip",
-  "minApk": 3,
+  "version": "1.4.0",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.4.0.zip",
+  "minApk": 5,
+  "checksum": "180cfbdf9daca05f866bed49f4f9d5c5e8df0582d562a18c07df5a9be40a94a1",
   "notes": [
    "Nhiệm vụ hằng ngày và điểm danh 7 ngày",
-   "Ngư Điển có hình từng loài cá, thưởng khi gom đủ hàng, cột, mốc",
+   "Ngư Điển có hình từng loài cá, thưởng khi gom đủ",
    "Mua thêm ô ấp trứng, tăng tốc ấp",
    "Cường hóa trang bị +1 đến +10, bộ trang bị 3 và 5 món",
    "Linh thú: Cua, Rùa, Sứa, Sao Biển bơi theo cá và giúp đánh boss",
-   "Bản đồ mới Rừng Rong Cổ, Cung Điện Long Vương; boss biến hình khi còn nửa máu",
+   "Bản đồ Rừng Rong Cổ, Cung Điện Long Vương; boss biến hình",
    "Tháp Thủy Thần 100 tầng",
-   "Hình cá trong danh sách, vệt lấp lánh cho cá mặc đồ xịn",
-   "Sửa lỗi kiểm tra cập nhật"
+   "Sửa lỗi tự cập nhật: từ bản này game tự cập nhật không cần cài lại"
   ],
-  "date": "2026-12-09"
+  "date": "2026-12-08"
  },
  "apk": {
-  "code": 3,
-  "name": "1.3",
+  "code": 5,
+  "name": "1.4",
   "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/Ngu-Long.apk",
   "size": "8 MB",
   "force": false,
   "notes": [
    "Nhiệm vụ hằng ngày và điểm danh 7 ngày",
-   "Ngư Điển có hình từng loài cá, thưởng khi gom đủ hàng, cột, mốc",
+   "Ngư Điển có hình từng loài cá, thưởng khi gom đủ",
    "Mua thêm ô ấp trứng, tăng tốc ấp",
    "Cường hóa trang bị +1 đến +10, bộ trang bị 3 và 5 món",
    "Linh thú: Cua, Rùa, Sứa, Sao Biển bơi theo cá và giúp đánh boss",
-   "Bản đồ mới Rừng Rong Cổ, Cung Điện Long Vương; boss biến hình khi còn nửa máu",
+   "Bản đồ Rừng Rong Cổ, Cung Điện Long Vương; boss biến hình",
    "Tháp Thủy Thần 100 tầng",
-   "Hình cá trong danh sách, vệt lấp lánh cho cá mặc đồ xịn",
-   "Sửa lỗi kiểm tra cập nhật"
+   "Sửa lỗi tự cập nhật: từ bản này game tự cập nhật không cần cài lại"
   ]
  }
 }
