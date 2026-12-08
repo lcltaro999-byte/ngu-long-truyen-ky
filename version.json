@@ -1,31 +1,35 @@
 {
  "web": {
-  "version": "1.2.0",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.2.0.zip",
+  "version": "1.3.0",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.3.0.zip",
   "minApk": 3,
   "notes": [
-   "Cửa hàng: cá con, 6 loại thức ăn, rương trang bị",
-   "Tiến hóa: Cá con → Cá lớn → Ngư Long, đổi hình dạng",
-   "5 loài cá: Bống, Chép, Thần Tiên, Nóc, Kiếm",
-   "Trang bị Mũ, Giáp, Vũ khí, Bùa, Cánh với 6 cấp màu, cá mặc có viền sáng",
-   "Đánh boss: 3 bản đồ × 3 cấp, đội 6 cá, kỹ năng theo hệ, rớt đồ, thể lực",
-   "Nhạc nền Underwater Fantasy, âm thanh trận đánh và biểu tượng mới"
+   "Nhiệm vụ hằng ngày và điểm danh 7 ngày",
+   "Ngư Điển có hình từng loài cá, thưởng khi gom đủ hàng, cột, mốc",
+   "Mua thêm ô ấp trứng, tăng tốc ấp",
+   "Cường hóa trang bị +1 đến +10, bộ trang bị 3 và 5 món",
+   "Linh thú: Cua, Rùa, Sứa, Sao Biển bơi theo cá và giúp đánh boss",
+   "Bản đồ mới Rừng Rong Cổ, Cung Điện Long Vương; boss biến hình khi còn nửa máu",
+   "Tháp Thủy Thần 100 tầng",
+   "Hình cá trong danh sách, vệt lấp lánh cho cá mặc đồ xịn"
   ],
-  "date": "2026-12-08"
+  "date": "2026-12-09"
  },
  "apk": {
-  "code": 3,
-  "name": "1.2",
+  "code": 4,
+  "name": "1.3",
   "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/Ngu-Long.apk",
   "size": "8 MB",
   "force": false,
   "notes": [
-   "Cửa hàng: cá con, 6 loại thức ăn, rương trang bị",
-   "Tiến hóa: Cá con → Cá lớn → Ngư Long, đổi hình dạng",
-   "5 loài cá: Bống, Chép, Thần Tiên, Nóc, Kiếm",
-   "Trang bị Mũ, Giáp, Vũ khí, Bùa, Cánh với 6 cấp màu, cá mặc có viền sáng",
-   "Đánh boss: 3 bản đồ × 3 cấp, đội 6 cá, kỹ năng theo hệ, rớt đồ, thể lực",
-   "Nhạc nền Underwater Fantasy, âm thanh trận đánh và biểu tượng mới"
+   "Nhiệm vụ hằng ngày và điểm danh 7 ngày",
+   "Ngư Điển có hình từng loài cá, thưởng khi gom đủ hàng, cột, mốc",
+   "Mua thêm ô ấp trứng, tăng tốc ấp",
+   "Cường hóa trang bị +1 đến +10, bộ trang bị 3 và 5 món",
+   "Linh thú: Cua, Rùa, Sứa, Sao Biển bơi theo cá và giúp đánh boss",
+   "Bản đồ mới Rừng Rong Cổ, Cung Điện Long Vương; boss biến hình khi còn nửa máu",
+   "Tháp Thủy Thần 100 tầng",
+   "Hình cá trong danh sách, vệt lấp lánh cho cá mặc đồ xịn"
   ]
  }
 }
