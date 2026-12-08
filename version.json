@@ -1,18 +1,11 @@
 {
  "web": {
-  "version": "1.4.0",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.4.0.zip",
+  "version": "1.4.1",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.4.1.zip",
   "minApk": 5,
-  "checksum": "180cfbdf9daca05f866bed49f4f9d5c5e8df0582d562a18c07df5a9be40a94a1",
+  "checksum": "1ea77510c781d3dfdeaa8eb8ad6fbf90b62edf6eeb7d25a5c9bc025df1a69dfd",
   "notes": [
-   "Nhiệm vụ hằng ngày và điểm danh 7 ngày",
-   "Ngư Điển có hình từng loài cá, thưởng khi gom đủ",
-   "Mua thêm ô ấp trứng, tăng tốc ấp",
-   "Cường hóa trang bị +1 đến +10, bộ trang bị 3 và 5 món",
-   "Linh thú: Cua, Rùa, Sứa, Sao Biển bơi theo cá và giúp đánh boss",
-   "Bản đồ Rừng Rong Cổ, Cung Điện Long Vương; boss biến hình",
-   "Tháp Thủy Thần 100 tầng",
-   "Sửa lỗi tự cập nhật: từ bản này game tự cập nhật không cần cài lại"
+   "Danh sách ghi chú tự cuộn, nút luôn hiện"
   ],
   "date": "2026-12-08"
  },
