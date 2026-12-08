@@ -4,10 +4,17 @@
   "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.3.1.zip",
   "minApk": 3,
   "notes": [
-   "Sửa lỗi kiểm tra cập nhật",
-   "Thu gọn bảng nhiệm vụ cho vừa màn hình điện thoại"
+   "Nhiệm vụ hằng ngày và điểm danh 7 ngày",
+   "Ngư Điển có hình từng loài cá, thưởng khi gom đủ hàng, cột, mốc",
+   "Mua thêm ô ấp trứng, tăng tốc ấp",
+   "Cường hóa trang bị +1 đến +10, bộ trang bị 3 và 5 món",
+   "Linh thú: Cua, Rùa, Sứa, Sao Biển bơi theo cá và giúp đánh boss",
+   "Bản đồ mới Rừng Rong Cổ, Cung Điện Long Vương; boss biến hình khi còn nửa máu",
+   "Tháp Thủy Thần 100 tầng",
+   "Hình cá trong danh sách, vệt lấp lánh cho cá mặc đồ xịn",
+   "Sửa lỗi kiểm tra cập nhật"
   ],
-  "date": "2026-12-08"
+  "date": "2026-12-09"
  },
  "apk": {
   "code": 3,
@@ -23,7 +30,8 @@
    "Linh thú: Cua, Rùa, Sứa, Sao Biển bơi theo cá và giúp đánh boss",
    "Bản đồ mới Rừng Rong Cổ, Cung Điện Long Vương; boss biến hình khi còn nửa máu",
    "Tháp Thủy Thần 100 tầng",
-   "Hình cá trong danh sách, vệt lấp lánh cho cá mặc đồ xịn"
+   "Hình cá trong danh sách, vệt lấp lánh cho cá mặc đồ xịn",
+   "Sửa lỗi kiểm tra cập nhật"
   ]
  }
 }
