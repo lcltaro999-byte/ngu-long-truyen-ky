@@ -1,14 +1,14 @@
 {
  "web": {
-  "version": "1.5.5",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.5.5.zip",
+  "version": "1.5.6",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.5.6.zip",
   "minApk": 6,
-  "checksum": "01bf7de8ac9386ec6e2f6025e421f3ed37360bf50599d957bbc91f83d31290a3",
+  "checksum": "95f7eddf874bf1e3ed3152b81c02f63b03a636d2ee08d51b3797ebbbe9fd4005",
   "notes": [
-   "Đấu Trường Đại Dương: mỗi ngày 5 vé đấu 6v6 miễn phí, chọn 1 trong 3 đối thủ",
-   "Leo 7 bậc hạng tới Hải Vương ZELDA, nhận quà bậc mỗi ngày và quà đột phá",
-   "Bảng xếp hạng 30 Chủ hồ, đặt biệt danh, xem đội hình cao thủ",
-   "Đổi Huy chương Hải Vương lấy rương Sử Thi, Thần Thoại và Trứng Ngư chiến ZELDA"
+   "Lực chiến: mỗi cá và cả đội có chỉ số Lực chiến, hiện trên thanh trên cùng",
+   "Bảng xếp hạng Lực chiến đội 31 Chủ hồ và 7 mốc thưởng Lực chiến",
+   "Cánh Hải Vương: cánh hiếm +30% Công, Thủ, Máu, dùng 7 ngày",
+   "Nhận cánh ở Đấu Trường: đổi 150 Huy chương, quà bậc Hoàng Kim, Hải Vương và mốc Lực chiến"
   ],
   "date": "2026-12-09"
  },
