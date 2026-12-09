@@ -1,15 +1,11 @@
 {
  "web": {
-  "version": "1.4.4",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.4.4.zip",
+  "version": "1.4.5",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.4.5.zip",
   "minApk": 5,
-  "checksum": "aeaeca1b1a13b049ffff7da055c33a233e5b89c36c94103057bd11b119dbc1a3",
+  "checksum": "abc2af3003a30cf4fa35caba115e55dc2234c67306073cc59566ffd2f07a3e0b",
   "notes": [
-   "Đánh boss: mỗi boss một hòn đảo riêng",
-   "Lai giống gọn gàng, cân đối hơn",
-   "Nhiệm vụ gọn hơn, có icon",
-   "Linh thú và trang bị thẳng hàng",
-   "Bảng thông tin cá không bị cắt"
+   "Thanh cá bên ngoài sắp xếp thẳng hàng với thanh mồi"
   ],
   "date": "2026-12-09"
  },
