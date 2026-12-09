@@ -1,11 +1,15 @@
 {
  "web": {
-  "version": "1.4.3",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.4.3.zip",
+  "version": "1.4.4",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.4.4.zip",
   "minApk": 5,
-  "checksum": "ec6e23317a7c9c576c48b0d86071acdb27fd56a84c7411bccb24822d39aa2a84",
+  "checksum": "aeaeca1b1a13b049ffff7da055c33a233e5b89c36c94103057bd11b119dbc1a3",
   "notes": [
-   "Sắp xếp lại nút cho vừa màn hình điện thoại"
+   "Đánh boss: mỗi boss một hòn đảo riêng",
+   "Lai giống gọn gàng, cân đối hơn",
+   "Nhiệm vụ gọn hơn, có icon",
+   "Linh thú và trang bị thẳng hàng",
+   "Bảng thông tin cá không bị cắt"
   ],
   "date": "2026-12-09"
  },
