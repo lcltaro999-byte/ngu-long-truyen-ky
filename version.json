@@ -1,11 +1,14 @@
 {
  "web": {
-  "version": "1.4.5",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.4.5.zip",
+  "version": "1.4.6",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.4.6.zip",
   "minApk": 5,
-  "checksum": "abc2af3003a30cf4fa35caba115e55dc2234c67306073cc59566ffd2f07a3e0b",
+  "checksum": "a401522880fa5903da1304ee2b1d4f9d0cb1c3f267e7fd5d6fa93b89b43e190d",
   "notes": [
-   "Thanh cá bên ngoài sắp xếp thẳng hàng với thanh mồi"
+   "12 loài cá cảnh đời thường: Cá Vàng, Xiêm, Koi, Bảy Màu, Hề, Thần Tiên, Dĩa, Neon, La Hán, Nóc, Ngựa, Hồng Két",
+   "Cá cảnh chỉ để ngắm, nhả xu cả khi tắt game, không cần cho ăn",
+   "5 phông nền hồ: Tàn tích, Bể thủy sinh, Rạn san hô, Hồ sen, Biển đêm",
+   "Mua ở Cửa hàng → Cá cảnh / Phông nền. Ngư Điển có thêm mục Cá cảnh"
   ],
   "date": "2026-12-09"
  },
