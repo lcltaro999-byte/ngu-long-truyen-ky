@@ -1,11 +1,18 @@
 {
  "web": {
-  "version": "1.5.1",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.5.1.zip",
+  "version": "1.5.2",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.5.2.zip",
   "minApk": 6,
-  "checksum": "c9ad8a85591ba5ff7e43432e5864053336dc329251d0b5844ef62d3dcf366e38",
+  "checksum": "813a69e083d232d24eddca6b76387fcb9311e30916f4e9c4337cdd55ccb718e3",
   "notes": [
-   "Chơi được trên iPhone: mở link bằng Safari rồi Thêm vào MH chính"
+   "Lai giống giờ dùng cá cảnh: xem tỉ lệ ra từng loài, trứng hiếm ấp lâu hơn",
+   "11 cá cảnh mới chỉ lai mới có (Cá Rồng Kim, Koi Hoàng Kim…)",
+   "Ngư chiến không bán nữa, chỉ nở ra từ trứng cá cảnh, chỉ số gốc cao. Hồ tối đa 6 ngư chiến",
+   "6 ngư chiến dòng ZELDA PHONE cực hiếm",
+   "Trang bị có hệ (cùng hệ với cá +25%), bảng hiệu ứng bộ, chạm ô để lọc túi đồ",
+   "Cường hóa luôn thành công",
+   "Cánh lông vũ phát sáng mới",
+   "Sửa phông chữ thiếu dấu (Truyền, Huyền…)"
   ],
   "date": "2026-12-09"
  },
