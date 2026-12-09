@@ -1,14 +1,14 @@
 {
  "web": {
-  "version": "1.5.4",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.5.4.zip",
+  "version": "1.5.5",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.5.5.zip",
   "minApk": 6,
-  "checksum": "49240154664898cffcf6666598afac2fceed860e7f9835d9dd6e0e885fe078bb",
+  "checksum": "01bf7de8ac9386ec6e2f6025e421f3ed37360bf50599d957bbc91f83d31290a3",
   "notes": [
-   "Phông nền ZELDA PHONE: tàu đắm, rương vàng, tượng điện thoại phát sáng. Đang dùng được +5% công, thủ, máu, xu, kinh nghiệm",
-   "Hiệu ứng đánh mới: lấy đà, lao kèm vệt sáng, khựng hình khi trúng, hất lùi đối thủ, lóe sáng khi tung tuyệt kỹ",
-   "Thanh tài nguyên phía trên đẹp hơn, số nảy lên khi nhận xu/ngọc",
-   "Code quà mới có thể tặng ngư chiến ZELDA PHONE và phông nền"
+   "Đấu Trường Đại Dương: mỗi ngày 5 vé đấu 6v6 miễn phí, chọn 1 trong 3 đối thủ",
+   "Leo 7 bậc hạng tới Hải Vương ZELDA, nhận quà bậc mỗi ngày và quà đột phá",
+   "Bảng xếp hạng 30 Chủ hồ, đặt biệt danh, xem đội hình cao thủ",
+   "Đổi Huy chương Hải Vương lấy rương Sử Thi, Thần Thoại và Trứng Ngư chiến ZELDA"
   ],
   "date": "2026-12-09"
  },
