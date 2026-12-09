@@ -1,12 +1,11 @@
 {
  "web": {
-  "version": "1.5.0",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.5.0.zip",
+  "version": "1.5.1",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.5.1.zip",
   "minApk": 6,
-  "checksum": "95cb11fcab93e814dbb3ccd64c7c9b8792b5be53e8aae730cb7ba159d0d5493c",
+  "checksum": "c9ad8a85591ba5ff7e43432e5864053336dc329251d0b5844ef62d3dcf366e38",
   "notes": [
-   "Icon game mới đẹp hơn",
-   "Màn hình chờ khi vào game: logo, thanh tải và mẹo chơi"
+   "Chơi được trên iPhone: mở link bằng Safari rồi Thêm vào MH chính"
   ],
   "date": "2026-12-09"
  },
