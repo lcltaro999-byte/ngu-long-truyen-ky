@@ -1,32 +1,24 @@
 {
  "web": {
-  "version": "1.4.6",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.4.6.zip",
-  "minApk": 5,
-  "checksum": "a401522880fa5903da1304ee2b1d4f9d0cb1c3f267e7fd5d6fa93b89b43e190d",
+  "version": "1.5.0",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.5.0.zip",
+  "minApk": 6,
+  "checksum": "95cb11fcab93e814dbb3ccd64c7c9b8792b5be53e8aae730cb7ba159d0d5493c",
   "notes": [
-   "12 loài cá cảnh đời thường: Cá Vàng, Xiêm, Koi, Bảy Màu, Hề, Thần Tiên, Dĩa, Neon, La Hán, Nóc, Ngựa, Hồng Két",
-   "Cá cảnh chỉ để ngắm, nhả xu cả khi tắt game, không cần cho ăn",
-   "5 phông nền hồ: Tàn tích, Bể thủy sinh, Rạn san hô, Hồ sen, Biển đêm",
-   "Mua ở Cửa hàng → Cá cảnh / Phông nền. Ngư Điển có thêm mục Cá cảnh"
+   "Icon game mới đẹp hơn",
+   "Màn hình chờ khi vào game: logo, thanh tải và mẹo chơi"
   ],
   "date": "2026-12-09"
  },
  "apk": {
-  "code": 5,
-  "name": "1.4",
+  "code": 6,
+  "name": "1.5",
   "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/Ngu-Long.apk",
   "size": "8 MB",
   "force": false,
   "notes": [
-   "Nhiệm vụ hằng ngày và điểm danh 7 ngày",
-   "Ngư Điển có hình từng loài cá, thưởng khi gom đủ",
-   "Mua thêm ô ấp trứng, tăng tốc ấp",
-   "Cường hóa trang bị +1 đến +10, bộ trang bị 3 và 5 món",
-   "Linh thú: Cua, Rùa, Sứa, Sao Biển bơi theo cá và giúp đánh boss",
-   "Bản đồ Rừng Rong Cổ, Cung Điện Long Vương; boss biến hình",
-   "Tháp Thủy Thần 100 tầng",
-   "Sửa lỗi tự cập nhật: từ bản này game tự cập nhật không cần cài lại"
+   "Icon game mới đẹp hơn",
+   "Màn hình chờ khi vào game: logo, thanh tải và mẹo chơi"
   ]
  }
 }
