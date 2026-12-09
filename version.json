@@ -1,15 +1,11 @@
 {
  "web": {
-  "version": "1.4.2",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.4.2.zip",
+  "version": "1.4.3",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.4.3.zip",
   "minApk": 5,
-  "checksum": "5a2a23f8490017d2f256734d0d77e8ff142f17211d48c2f9ceb0ba686117f5b9",
+  "checksum": "ec6e23317a7c9c576c48b0d86071acdb27fd56a84c7411bccb24822d39aa2a84",
   "notes": [
-   "Giao diện mới: nút to hơn chỉ có icon, có nền",
-   "Icon mới cho các loại thức ăn",
-   "Sửa lỗi tên cá bị cắt chữ",
-   "Thêm âm thanh: mở bảng, thả mồi, trang bị, cường hóa, linh thú, nhận quà",
-   "Nhập code quà tặng (nút hộp quà trên cùng)"
+   "Sắp xếp lại nút cho vừa màn hình điện thoại"
   ],
   "date": "2026-12-09"
  },
