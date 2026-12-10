@@ -1,14 +1,12 @@
 {
  "web": {
-  "version": "1.12.0",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.12.0.zip",
+  "version": "1.12.1",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.12.1.zip",
   "minApk": 13,
-  "checksum": "c918a72da60db6baa347e8422292acb7a8686f93f9b1f301c180a6fc74163964",
+  "checksum": "a6eb4eaaccd75a5cfe64206d00609d47b550c0a81ff6f66665b9534fbc10b5ea",
   "notes": [
-   "Sửa thanh HUD phía trên cân đối trên màn hình ngang điện thoại, không bị che số",
-   "Thu gọn giao diện Lai cá và Lò ấp, hiển thị đầy đủ bảng tỉ lệ cá",
-   "Tích hợp đăng nhập và liên kết tài khoản Google trực tiếp trong game Android",
-   "Thêm nút chỉ dẫn cuộn xuống xem Kỹ năng & Thao tác trong thẻ thông tin cá"
+   "Hiển thị đầy đủ nút Cài đặt trên thanh HUD điện thoại màn hình ngang",
+   "Nâng cấp icon Sự kiện Tết 2027 rực rỡ với đèn lồng hoàng kim, sao pháo và dải băng vàng nổi bật"
   ],
   "date": "2026-12-10"
  },
