@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đăng nhập Google · Ngư Long Truyền Kỳ</title>
+<style>
+  body { margin:0; min-height:100vh; display:grid; place-items:center; background:#071826; color:#f2efe6; font:600 15px/1.5 system-ui,-apple-system,sans-serif; padding:20px; text-align:center; }
+  .box { max-width:390px; padding:24px 22px; border-radius:20px; background:linear-gradient(165deg,#0f2a3f,#081928); border:1.5px solid rgba(212,176,106,.5); box-shadow:0 16px 40px rgba(0,0,0,.45); }
+  h2 { margin:0 0 8px; font-size:19px; color:#ffe588; }
+  p { margin:0; font-size:14px; color:#c8e3f2; }
+  button { margin-top:16px; padding:12px 22px; border-radius:999px; border:0; background:#fff; color:#18202c; font:700 15px system-ui; cursor:pointer; box-shadow:0 4px 14px rgba(0,0,0,.35); }
+</style>
+</head>
+<body>
+<div class="box">
+  <h2>Ngư Long Truyền Kỳ</h2>
+  <p id="msg">Đang mở cửa sổ chọn tài khoản Google thật…</p>
+  <button id="go" style="display:none">Chọn tài khoản Google</button>
+</div>
+<script type="module">
+  const qs = new URLSearchParams(location.search);
+  const state = qs.get('state') || '';
+  const cid = (qs.get('cid') || '').trim();
+  const fbCfg = {
+    apiKey: 'AIzaSyCREuHJKrINsUpke5HBZOcmk4R-NN-3iWw',
+    authDomain: 'zp-live.firebaseapp.com',
+    projectId: 'zp-live',
+  };
+  const msg = document.getElementById('msg');
+  const btn = document.getElementById('go');
+
+  function returnToApp({ accessToken = '', idToken = '', firebaseIdToken = '' }) {
+    msg.textContent = 'Đã xác thực Google thành công! Đang quay lại game…';
+    btn.style.display = 'none';
+    const ret = new URLSearchParams();
+    if (state) ret.set('state', state);
+    if (accessToken) ret.set('access_token', accessToken);
+    if (idToken) ret.set('id_token', idToken);
+    if (firebaseIdToken) ret.set('fb_token', firebaseIdToken);
+    location.href = 'vn.zeldaphone.ngulong://google-auth?' + ret.toString();
+  }
+
+  async function runOAuth() {
+    try {
+      if (cid && cid.includes('.apps.googleusercontent.com')) {
+        await new Promise((ok, err) => {
+          if (window.google?.accounts?.oauth2) { ok(); return; }
+          const s = document.createElement('script');
+          s.src = 'https://accounts.google.com/gsi/client';
+          s.onload = ok; s.onerror = err;
+          document.head.appendChild(s);
+        });
+        const client = google.accounts.oauth2.initTokenClient({
+          client_id: cid,
+          scope: 'openid email profile',
+          callback: (r) => {
+            if (r?.access_token) returnToApp({ accessToken: r.access_token });
+            else { msg.textContent = 'Chưa chọn tài khoản Google. Bấm nút bên dưới để thử lại:'; btn.style.display = 'inline-block'; }
+          },
+        });
+        client.requestAccessToken({ prompt: 'select_account' });
+        return;
+      }
+      const { initializeApp } = await import('https://www.gstatic.com/firebasejs/11.1.0/firebase-app.js');
+      const { getAuth, GoogleAuthProvider, signInWithPopup } = await import('https://www.gstatic.com/firebasejs/11.1.0/firebase-auth.js');
+      const app = initializeApp(fbCfg, 'ngulong-apk-oauth');
+      const auth = getAuth(app);
+      const prov = new GoogleAuthProvider();
+      prov.addScope('email');
+      prov.addScope('profile');
+      prov.setCustomParameters({ prompt: 'select_account' });
+      const cred = await signInWithPopup(auth, prov);
+      const gCred = GoogleAuthProvider.credentialFromResult(cred);
+      const fbTk = await cred.user.getIdToken();
+      returnToApp({
+        accessToken: gCred?.accessToken || '',
+        idToken: gCred?.idToken || '',
+        firebaseIdToken: fbTk,
+      });
+    } catch {
+      msg.textContent = 'Chạm nút bên dưới để mở cửa sổ đăng nhập Google:';
+      btn.style.display = 'inline-block';
+    }
+  }
+
+  btn.onclick = runOAuth;
+  runOAuth();
+</script>
+</body>
+</html>

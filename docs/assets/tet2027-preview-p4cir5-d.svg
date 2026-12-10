@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 210">
+  <defs>
+    <linearGradient id="bgSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3f081b"/>
+      <stop offset="36%" stop-color="#961329"/>
+      <stop offset="74%" stop-color="#d8352b"/>
+      <stop offset="100%" stop-color="#330612"/>
+    </linearGradient>
+    <radialGradient id="sunHalo" cx="50%" cy="46%" r="50%">
+      <stop offset="0%" stop-color="#fff4b2" stop-opacity="0.95"/>
+      <stop offset="30%" stop-color="#ffc447" stop-opacity="0.64"/>
+      <stop offset="68%" stop-color="#ff5330" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#ff5330" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floorGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#851527"/>
+      <stop offset="48%" stop-color="#4d0917"/>
+      <stop offset="100%" stop-color="#21030b"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff6c2"/>
+      <stop offset="50%" stop-color="#ffd24c"/>
+      <stop offset="100%" stop-color="#cf8213"/>
+    </linearGradient>
+    <linearGradient id="roofRed" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff404c"/>
+      <stop offset="55%" stop-color="#c61325"/>
+      <stop offset="100%" stop-color="#780714"/>
+    </linearGradient>
+    <radialGradient id="lanternGlow" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#fff2a3"/>
+      <stop offset="46%" stop-color="#ff3b3b"/>
+      <stop offset="100%" stop-color="#9e0a1b"/>
+    </radialGradient>
+    <g id="mai">
+      <circle cx="0" cy="-4" r="2.6" fill="#ffe34d"/>
+      <circle cx="3.8" cy="-1.2" r="2.6" fill="#ffd633"/>
+      <circle cx="2.4" cy="3.2" r="2.6" fill="#ffe34d"/>
+      <circle cx="-2.4" cy="3.2" r="2.6" fill="#ffd633"/>
+      <circle cx="-3.8" cy="-1.2" r="2.6" fill="#ffeb70"/>
+      <circle cx="0" cy="0" r="1.6" fill="#d91e36"/>
+    </g>
+    <g id="dao">
+      <circle cx="0" cy="-4" r="2.6" fill="#ff99c5"/>
+      <circle cx="3.8" cy="-1.2" r="2.6" fill="#ff70ab"/>
+      <circle cx="2.4" cy="3.2" r="2.6" fill="#ff85b8"/>
+      <circle cx="-2.4" cy="3.2" r="2.6" fill="#ff70ab"/>
+      <circle cx="-3.8" cy="-1.2" r="2.6" fill="#ffadd0"/>
+      <circle cx="0" cy="0" r="1.5" fill="#ffe885"/>
+    </g>
+    <g id="lantern">
+      <circle cx="0" cy="6.8" r="12.5" fill="#ffb033" opacity="0.24"/>
+      <line x1="0" y1="-6" x2="0" y2="0" stroke="#ffd86e" stroke-width="1.3"/>
+      <ellipse cx="0" cy="6.8" rx="7.3" ry="6.3" fill="url(#lanternGlow)" stroke="#ffd96e" stroke-width="1.1"/>
+      <path d="M-3.3 0.8 Q-5.2 6.8 -3.3 12.8 M3.3 0.8 Q5.2 6.8 3.3 12.8 M0 0.4 L0 13.2" stroke="#ffd261" stroke-width="0.7" fill="none" opacity="0.75"/>
+      <rect x="-4" y="-0.6" width="8" height="2" rx="0.8" fill="#ffd24c"/>
+      <rect x="-3.8" y="12.2" width="7.6" height="2" rx="0.8" fill="#ffd24c"/>
+      <line x1="-1.3" y1="14.2" x2="-1.7" y2="19.8" stroke="#ffcc4d" stroke-width="1.05" stroke-linecap="round"/>
+      <line x1="0" y1="14.2" x2="0" y2="20.8" stroke="#ff5252" stroke-width="1.05" stroke-linecap="round"/>
+      <line x1="1.3" y1="14.2" x2="1.7" y2="19.8" stroke="#ffcc4d" stroke-width="1.05" stroke-linecap="round"/>
+    </g>
+  </defs>
+
+  <!-- Nền trời thủy cung xuân đỏ vàng -->
+  <rect width="320" height="210" fill="url(#bgSky)"/>
+  <circle cx="160" cy="96" r="126" fill="url(#sunHalo)"/>
+
+  <!-- Tia nắng xuân lấp lánh dưới nước -->
+  <g opacity="0.17" fill="#fff4b8">
+    <polygon points="46,0 82,0 124,170 76,170"/>
+    <polygon points="136,0 184,0 208,170 112,170"/>
+    <polygon points="236,0 272,0 242,170 198,170"/>
+  </g>
+
+  <!-- Hào quang mặt trời sau cổng đình -->
+  <circle cx="160" cy="98" r="46" fill="#ffe787" opacity="0.28"/>
+  <circle cx="160" cy="98" r="33" fill="#fff1b8" opacity="0.34"/>
+
+  <!-- Pháo hoa giao thừa -->
+  <g stroke-linecap="round" opacity="0.9">
+    <g transform="translate(66,38)" stroke="#ffe26a" stroke-width="1.5">
+      <line x1="0" y1="-14" x2="0" y2="-5"/><line x1="0" y1="5" x2="0" y2="14"/>
+      <line x1="-14" y1="0" x2="-5" y2="0"/><line x1="5" y1="0" x2="14" y2="0"/>
+      <line x1="-10" y1="-10" x2="-3.6" y2="-3.6"/><line x1="3.6" y1="3.6" x2="10" y2="10"/>
+      <line x1="10" y1="-10" x2="3.6" y2="-3.6"/><line x1="-3.6" y1="3.6" x2="-10" y2="10"/>
+      <circle cx="0" cy="0" r="2.2" fill="#fff8d1" stroke="none"/>
+    </g>
+    <g transform="translate(254,36)" stroke="#ff94c8" stroke-width="1.5">
+      <line x1="0" y1="-14" x2="0" y2="-5"/><line x1="0" y1="5" x2="0" y2="14"/>
+      <line x1="-14" y1="0" x2="-5" y2="0"/><line x1="5" y1="0" x2="14" y2="0"/>
+      <line x1="-10" y1="-10" x2="-3.6" y2="-3.6"/><line x1="3.6" y1="3.6" x2="10" y2="10"/>
+      <line x1="10" y1="-10" x2="3.6" y2="-3.6"/><line x1="-3.6" y1="3.6" x2="-10" y2="10"/>
+      <circle cx="0" cy="0" r="2.2" fill="#ffe8f4" stroke="none"/>
+    </g>
+  </g>
+
+  <!-- Bóng san hô tầng xa -->
+  <path d="M0 148 Q45 134 90 145 T184 143 T276 140 L320 148 L320 210 L0 210 Z" fill="#590c1b" opacity="0.65"/>
+
+  <!-- Dây đèn lồng đỏ giăng xuân -->
+  <path d="M0 12 Q80 30 160 16 Q240 30 320 12" fill="none" stroke="#ffd66e" stroke-width="1.1" opacity="0.72"/>
+  <use href="#lantern" transform="translate(34,18) scale(0.9)"/>
+  <use href="#lantern" transform="translate(95,22) scale(0.74)"/>
+  <use href="#lantern" transform="translate(225,22) scale(0.74)"/>
+  <use href="#lantern" transform="translate(286,18) scale(0.9)"/>
+
+  <!-- Nền cát đỏ kim sa -->
+  <path d="M0 156 Q84 146 160 150 Q238 154 320 146 L320 210 L0 210 Z" fill="url(#floorGrad)"/>
+  <path d="M0 156 Q84 146 160 150 Q238 154 320 146" fill="none" stroke="#ffd261" stroke-width="1.4" opacity="0.58"/>
+  <ellipse cx="160" cy="171" rx="88" ry="11" fill="#ffd45e" opacity="0.16"/>
+
+  <!-- Bậc thềm đá Cổng Đình -->
+  <rect x="96" y="155" width="128" height="6.5" rx="3" fill="#911829" stroke="#ffd566" stroke-width="1.1"/>
+  <rect x="88" y="161" width="144" height="6.5" rx="3" fill="#6b0e1c" stroke="#eab543" stroke-width="1"/>
+
+  <!-- CỔNG ĐÌNH XUÂN 2 TẦNG MÁI ĐAO CONG -->
+  <g>
+    <rect x="107" y="83" width="9" height="73" rx="2" fill="#ba1325" stroke="#ffd86b" stroke-width="1.2"/>
+    <rect x="204" y="83" width="9" height="73" rx="2" fill="#ba1325" stroke="#ffd86b" stroke-width="1.2"/>
+    <rect x="123.5" y="88" width="7" height="68" rx="1.8" fill="#9c0e1e" stroke="#f5c451" stroke-width="1"/>
+    <rect x="189.5" y="88" width="7" height="68" rx="1.8" fill="#9c0e1e" stroke="#f5c451" stroke-width="1"/>
+    <g fill="#ffe484">
+      <circle cx="111.5" cy="100" r="1.4"/><circle cx="111.5" cy="112" r="1.4"/><circle cx="111.5" cy="124" r="1.4"/><circle cx="111.5" cy="136" r="1.4"/>
+      <circle cx="208.5" cy="100" r="1.4"/><circle cx="208.5" cy="112" r="1.4"/><circle cx="208.5" cy="124" r="1.4"/><circle cx="208.5" cy="136" r="1.4"/>
+    </g>
+
+    <use href="#lantern" transform="translate(117,86) scale(0.68)"/>
+    <use href="#lantern" transform="translate(203,86) scale(0.68)"/>
+
+    <!-- Mái đao tầng dưới -->
+    <path d="M84 85 Q102 83 117 73 L203 73 Q218 83 236 85 Q226 92 210 89 L110 89 Q94 92 84 85 Z" fill="url(#roofRed)" stroke="url(#goldGrad)" stroke-width="1.8"/>
+    <path d="M84 85 Q77 77 83 71 Q86 78 92 81" fill="none" stroke="url(#goldGrad)" stroke-width="2.1" stroke-linecap="round"/>
+    <path d="M236 85 Q243 77 237 71 Q234 78 228 81" fill="none" stroke="url(#goldGrad)" stroke-width="2.1" stroke-linecap="round"/>
+
+    <!-- Bảng vàng XUÂN 2027 -->
+    <rect x="119" y="68" width="82" height="21" rx="5" fill="#7d0816" stroke="url(#goldGrad)" stroke-width="2"/>
+    <rect x="122" y="71" width="76" height="15" rx="3" fill="none" stroke="#ffe794" stroke-width="0.7" opacity="0.72"/>
+    <text x="160" y="82.6" text-anchor="middle" font-family="'Nunito','Segoe UI',sans-serif" font-size="11.6" font-weight="900" letter-spacing="0.5" fill="#fff2a3">XUÂN 2027</text>
+
+    <!-- Mái đao tầng trên -->
+    <path d="M100 67 Q128 60 160 46 Q192 60 220 67 Q209 73 194 70 L126 70 Q111 73 100 67 Z" fill="url(#roofRed)" stroke="url(#goldGrad)" stroke-width="1.8"/>
+    <path d="M100 67 Q93 59 99 53 Q102 60 108 63" fill="none" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round"/>
+    <path d="M220 67 Q227 59 221 53 Q218 60 212 63" fill="none" stroke="url(#goldGrad)" stroke-width="2" stroke-linecap="round"/>
+
+    <circle cx="160" cy="42" r="5" fill="url(#goldGrad)" stroke="#fff8d6" stroke-width="1"/>
+    <circle cx="160" cy="42" r="9" fill="#ffe57f" opacity="0.3"/>
+  </g>
+
+  <!-- CÂY MAI VÀNG BÊN TRÁI (nằm gọn trong vùng an toàn) -->
+  <g>
+    <polygon points="36,159 72,159 67,177 41,177" fill="#9e1425" stroke="#ffd666" stroke-width="1.4"/>
+    <rect x="33" y="155" width="42" height="5" rx="2.4" fill="url(#goldGrad)"/>
+    <circle cx="54" cy="168" r="4" fill="#ffd666" opacity="0.88"/>
+    <path d="M54 156 Q50 136 42 122 Q32 108 26 100 M47 132 Q60 115 78 107 M44 124 Q45 103 38 88 M56 119 Q67 101 63 86 M65 112 Q82 99 89 92" fill="none" stroke="#543018" stroke-width="4" stroke-linecap="round"/>
+    <use href="#mai" transform="translate(26,98) scale(1.1)"/>
+    <use href="#mai" transform="translate(36,108) scale(1.02)"/>
+    <use href="#mai" transform="translate(38,87) scale(1.16)"/>
+    <use href="#mai" transform="translate(51,97) scale(1.22)"/>
+    <use href="#mai" transform="translate(63,85) scale(1.1)"/>
+    <use href="#mai" transform="translate(72,101) scale(1.14)"/>
+    <use href="#mai" transform="translate(82,108) scale(0.98)"/>
+    <use href="#mai" transform="translate(89,92) scale(1.04)"/>
+    <use href="#mai" transform="translate(54,113) scale(1.02)"/>
+    <use href="#mai" transform="translate(29,115) scale(0.9)"/>
+    <rect x="74" y="112" width="6" height="8.8" rx="1.2" fill="#ff2638" stroke="#ffe066" stroke-width="0.85"/>
+    <rect x="32" y="119" width="5.6" height="8.4" rx="1.2" fill="#ff2638" stroke="#ffe066" stroke-width="0.85"/>
+  </g>
+
+  <!-- CÂY ĐÀO THẮM BÊN PHẢI -->
+  <g>
+    <polygon points="248,159 284,159 279,177 253,177" fill="#9e1425" stroke="#ffd666" stroke-width="1.4"/>
+    <rect x="245" y="155" width="42" height="5" rx="2.4" fill="url(#goldGrad)"/>
+    <circle cx="266" cy="168" r="4" fill="#ffd666" opacity="0.88"/>
+    <path d="M266 156 Q270 136 278 122 Q288 108 294 100 M273 132 Q260 115 242 107 M276 124 Q275 103 282 88 M264 119 Q253 101 257 86 M255 112 Q238 99 231 92" fill="none" stroke="#4a2518" stroke-width="4" stroke-linecap="round"/>
+    <use href="#dao" transform="translate(294,98) scale(1.1)"/>
+    <use href="#dao" transform="translate(284,108) scale(1.02)"/>
+    <use href="#dao" transform="translate(282,87) scale(1.16)"/>
+    <use href="#dao" transform="translate(269,97) scale(1.22)"/>
+    <use href="#dao" transform="translate(257,85) scale(1.1)"/>
+    <use href="#dao" transform="translate(248,101) scale(1.14)"/>
+    <use href="#dao" transform="translate(238,108) scale(0.98)"/>
+    <use href="#dao" transform="translate(231,92) scale(1.04)"/>
+    <use href="#dao" transform="translate(266,113) scale(1.02)"/>
+    <use href="#dao" transform="translate(291,115) scale(0.9)"/>
+    <rect x="240" y="112" width="6" height="8.8" rx="1.2" fill="#ff2638" stroke="#ffe066" stroke-width="0.85"/>
+  </g>
+
+  <!-- Bánh Chưng Xanh, Thỏi Vàng Kim Nguyên Bảo & Dưa Hấu Đỏ -->
+  <g transform="translate(119,157)">
+    <rect x="0" y="0" width="21" height="15" rx="2.8" fill="#2fa346" stroke="#ffe082" stroke-width="1.2"/>
+    <line x1="10.5" y1="0" x2="10.5" y2="15" stroke="#ffe082" stroke-width="1.1"/>
+    <line x1="0" y1="7.5" x2="21" y2="7.5" stroke="#ffe082" stroke-width="1.1"/>
+    <rect x="7" y="4" width="7" height="7" rx="1" fill="#d91e2e" stroke="#ffe57f" stroke-width="0.8"/>
+  </g>
+  <g transform="translate(160,168)">
+    <path d="M-14 -2 Q-10 7.5 0 7.5 Q10 7.5 14 -2 L9.5 -5.8 Q0 -3 -9.5 -5.8 Z" fill="url(#goldGrad)" stroke="#fff6c4" stroke-width="1"/>
+    <ellipse cx="0" cy="-5.2" rx="6.8" ry="3.2" fill="#fff099" stroke="#d48817" stroke-width="0.85"/>
+  </g>
+  <g transform="translate(192,164)">
+    <circle cx="0" cy="0" r="9.8" fill="#1e8738" stroke="#0d4a1d" stroke-width="1.2"/>
+    <path d="M-3.6 -9 Q-5.4 0 -3.6 9 M2 -9.2 Q3.8 0 2 9.2" fill="none" stroke="#0c421a" stroke-width="1.2"/>
+    <rect x="-4.2" y="-4.2" width="8.4" height="8.4" transform="rotate(45)" fill="#e01b2d" stroke="#ffe47a" stroke-width="0.85"/>
+    <path d="M8 4.8 A8.4 8.4 0 0 0 23 4.8 Z" fill="#23963f"/>
+    <path d="M9.4 4.8 A7 7 0 0 0 21.6 4.8 Z" fill="#ff334b"/>
+  </g>
+
+  <!-- Cặp Cá Chép Hóa Rồng tung tăng trước cổng -->
+  <g opacity="0.94">
+    <g transform="translate(101,122) rotate(-12)">
+      <ellipse cx="0" cy="0" rx="8.2" ry="3.8" fill="#ffa31a" stroke="#fff2a6" stroke-width="0.8"/>
+      <polygon points="-7.4,0 -13.8,-4.5 -12,0 -13.8,4.5" fill="#ff5733"/>
+      <circle cx="4.8" cy="-0.9" r="0.95" fill="#1a0b0e"/>
+    </g>
+    <g transform="translate(219,122) scale(-1,1) rotate(-12)">
+      <ellipse cx="0" cy="0" rx="8.2" ry="3.8" fill="#ff5e82" stroke="#ffe89e" stroke-width="0.8"/>
+      <polygon points="-7.4,0 -13.8,-4.5 -12,0 -13.8,4.5" fill="#ffd24c"/>
+      <circle cx="4.8" cy="-0.9" r="0.95" fill="#1a0b0e"/>
+    </g>
+  </g>
+
+  <!-- Hạt lộc vàng & cánh đào bay -->
+  <g fill="#ffe885" opacity="0.86">
+    <circle cx="24" cy="58" r="1.7"/><circle cx="84" cy="52" r="1.5"/><circle cx="132" cy="30" r="1.6"/>
+    <circle cx="188" cy="28" r="1.6"/><circle cx="236" cy="54" r="1.7"/><circle cx="296" cy="60" r="1.6"/>
+    <circle cx="146" cy="126" r="1.5"/><circle cx="176" cy="124" r="1.5"/><circle cx="160" cy="112" r="1.8"/>
+  </g>
+</svg>

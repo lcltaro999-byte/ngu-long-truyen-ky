@@ -1,0 +1,40 @@
+{
+ "codes": {
+  "15c375ebd9a4151e0446364faddc5f3df933e7134c20d848ee9e8d7c2064e1ae": {
+   "r": {
+    "coins": 500,
+    "gems": 10,
+    "food": {
+     "tep": 10,
+     "trun": 5
+    }
+   },
+   "msg": "Chào mừng bạn đến Ngư Long Truyền Kỳ!"
+  },
+  "7e328857ad9345d5285fcc137bd155f1d457f9d1a4d2c05207cb393c787a2e2c": {
+   "r": {
+    "coins": 9999999,
+    "gems": 99999
+   }
+  },
+  "f5a0a1f56049a40b2cb7e4654d3b5dd5a2713c9d2525ac94d9225b493d4594de": {
+   "r": {
+    "zp": 1,
+    "bg": "zelda"
+   },
+   "msg": "Quà từ ZELDA PHONE: 1 ngư chiến ZELDA ngẫu nhiên + phông nền ZELDA PHONE!"
+  },
+  "b9bb1a69628a6cf7b047fccb90269cac9d9fd17a162d9b61b9db9a9fe4956423": {
+   "r": {
+    "doom": 1,
+    "heroes": 3,
+    "gearSets": [
+     "tet",
+     "robot"
+    ],
+    "bg": "tet2027"
+   },
+   "msg": "Gói Trải Nghiệm Đặc Biệt: 1 Ngư chiến Cực Hiếm Chí Tôn, 3 Ngư chiến Siêu Anh Hùng, trọn Bộ Giáp Tết Kim Xuân (kèm Cánh Bướm Ngày Tết), trọn Bộ Chiến Giáp Robot & Phông nền Tết 2027 (+10% mọi chỉ số)!"
+  }
+ }
+}

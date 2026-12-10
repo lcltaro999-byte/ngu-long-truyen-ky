@@ -1,30 +1,30 @@
 {
  "web": {
-  "version": "1.10.0",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.10.0.zip",
-  "minApk": 11,
-  "checksum": "ad9a6573a9e8bfc94142ed5afa87dbd372987b6b39d57cb98688a90d140200d3",
+  "version": "1.11.0",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.11.0.zip",
+  "minApk": 12,
+  "checksum": "8e5cc66d76d63f89e98b9fd85691cb94420330cf2abe8666e63cf0b442bdbecc",
   "notes": [
-   "Ra mắt 7 Ngư chiến Chiến Thần & Chí Tôn Lục Bào Thiết Đế cực hiếm + 12 loài Cá cảnh mới, trưng bày đủ 73 loài 3D trong Cửa hàng",
-   "Bộ Chiến Giáp Siêu Anh Hùng (+30% chỉ số gốc) & Cánh Siêu Anh Hùng Vĩnh Viễn (+35% Công/Thủ/Máu) tại Rương mới & Đấu Trường",
-   "Tiến hóa Linh thú 3 bậc (Linh Thú → Chiến Thú 1.42x → Thần Thú 1.85x) phóng to kích thước 3D kèm giáp chiến, vương miện & hào quang",
-   "Lò Phân hủy trang bị nhận Tinh Hồn & Xu để Cường hóa Linh thú lên +10 (tăng mạnh chỉ số phẳng, % nội tại & kỹ năng hộ vệ)",
-   "Sửa lỗi hiển thị tên Bảng xếp hạng Lực chiến, giữ vị trí cuộn Hồ cá và tối ưu khung Đánh Boss / Xem Bộ Giáp trên điện thoại ngang"
+   "Sự kiện Tết Đinh Mùi 2027 (đếm ngược 30 ngày): săn 5 vật phẩm Tết đổi Phông nền Tết 2027 (+10% mọi chỉ số), Bộ Giáp Kim Xuân Tết & Cánh Bướm Ngày Tết 3D (+38% chỉ số vĩnh viễn)",
+   "Code quà TRAINGHIEM đặc biệt + Nhạc nền Hải Khúc Nắng Sớm mới kèm mục chọn 4 bản nhạc Hồ cá trong Cài đặt",
+   "Kết bạn qua Đấu Trường & Mã ID Game (NL-xxxxxx): ghé thăm hồ bạn bè giúp giảm 15 phút ấp trứng và trộm vàng đáy hồ mỗi ngày",
+   "Đăng nhập & Liên kết Google OAuth 2.0 thật sự (lấy ảnh đại diện, tên & Gmail xác thực) + Nâng cấp thẻ thông tin cá RPG, Lò Lai & Cường hóa",
+   "Hào quang lụa sáng tự nhiên khi mặc đủ bộ 5/5, hoạt ảnh cánh bướm & hoa Mai/Đào 3D riêng cho trang bị Tết, cân chỉnh kích cỡ Linh thú gọn đẹp"
   ],
   "date": "2026-12-10"
  },
  "apk": {
-  "code": 11,
-  "name": "1.10",
+  "code": 12,
+  "name": "1.11",
   "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/Ngu-Long.apk",
-  "size": "11 MB",
+  "size": "13 MB",
   "force": false,
   "notes": [
-   "Ra mắt 7 Ngư chiến Chiến Thần & Chí Tôn Lục Bào Thiết Đế cực hiếm + 12 loài Cá cảnh mới, trưng bày đủ 73 loài 3D trong Cửa hàng",
-   "Bộ Chiến Giáp Siêu Anh Hùng (+30% chỉ số gốc) & Cánh Siêu Anh Hùng Vĩnh Viễn (+35% Công/Thủ/Máu) tại Rương mới & Đấu Trường",
-   "Tiến hóa Linh thú 3 bậc (Linh Thú → Chiến Thú 1.42x → Thần Thú 1.85x) phóng to kích thước 3D kèm giáp chiến, vương miện & hào quang",
-   "Lò Phân hủy trang bị nhận Tinh Hồn & Xu để Cường hóa Linh thú lên +10 (tăng mạnh chỉ số phẳng, % nội tại & kỹ năng hộ vệ)",
-   "Sửa lỗi hiển thị tên Bảng xếp hạng Lực chiến, giữ vị trí cuộn Hồ cá và tối ưu khung Đánh Boss / Xem Bộ Giáp trên điện thoại ngang"
+   "Sự kiện Tết Đinh Mùi 2027 (đếm ngược 30 ngày): săn 5 vật phẩm Tết đổi Phông nền Tết 2027 (+10% mọi chỉ số), Bộ Giáp Kim Xuân Tết & Cánh Bướm Ngày Tết 3D (+38% chỉ số vĩnh viễn)",
+   "Code quà TRAINGHIEM đặc biệt + Nhạc nền Hải Khúc Nắng Sớm mới kèm mục chọn 4 bản nhạc Hồ cá trong Cài đặt",
+   "Kết bạn qua Đấu Trường & Mã ID Game (NL-xxxxxx): ghé thăm hồ bạn bè giúp giảm 15 phút ấp trứng và trộm vàng đáy hồ mỗi ngày",
+   "Đăng nhập & Liên kết Google OAuth 2.0 thật sự (lấy ảnh đại diện, tên & Gmail xác thực) + Nâng cấp thẻ thông tin cá RPG, Lò Lai & Cường hóa",
+   "Hào quang lụa sáng tự nhiên khi mặc đủ bộ 5/5, hoạt ảnh cánh bướm & hoa Mai/Đào 3D riêng cho trang bị Tết, cân chỉnh kích cỡ Linh thú gọn đẹp"
   ]
  }
 }
