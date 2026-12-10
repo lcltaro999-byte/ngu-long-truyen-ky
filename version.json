@@ -1,28 +1,24 @@
 {
  "web": {
-  "version": "1.6.0",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.6.0.zip",
-  "minApk": 7,
-  "checksum": "40f879b42f2b9d73e0273657859a05b45e5c0df5ea225f58bece892e809d10c6",
+  "version": "1.7.0",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.7.0.zip",
+  "minApk": 8,
+  "checksum": "a5e46d6b7ea860ac323e6256606289f2c600725abb52a318a1522cf29b0e910a",
   "notes": [
-   "Phông nền 3D mới: Tây Đô Cần Thơ (Cầu Cần Thơ, Chợ nổi Cái Răng, sen Bến Ninh Kiều)",
-   "Ngư chiến lột xác cơ bắp, dữ dội & bộ 5 Trang bị cơ khí phản lực Mecha 3D",
-   "Đấu Trường mở Bảng xếp hạng mượt tức thì, không còn khựng lần đầu",
-   "Sửa tràn màn hình Android, thu gọn popup Điểm danh 7 ngày và cân đối thanh HUD"
+   "Sửa lỗi thanh đen phía trên màn hình Android, hiển thị tràn viền toàn màn hình",
+   "Tải và cài đặt bản cập nhật mới trực tiếp trên nền game (có thanh % và chế độ chạy ngầm, không mở trình duyệt)"
   ],
   "date": "2026-12-10"
  },
  "apk": {
-  "code": 7,
-  "name": "1.6",
+  "code": 8,
+  "name": "1.7",
   "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/Ngu-Long.apk",
   "size": "11 MB",
   "force": false,
   "notes": [
-   "Phông nền 3D mới: Tây Đô Cần Thơ (Cầu Cần Thơ, Chợ nổi Cái Răng, sen Bến Ninh Kiều)",
-   "Ngư chiến lột xác cơ bắp, dữ dội & bộ 5 Trang bị cơ khí phản lực Mecha 3D",
-   "Đấu Trường mở Bảng xếp hạng mượt tức thì, không còn khựng lần đầu",
-   "Sửa tràn màn hình Android, thu gọn popup Điểm danh 7 ngày và cân đối thanh HUD"
+   "Sửa lỗi thanh đen phía trên màn hình Android, hiển thị tràn viền toàn màn hình",
+   "Tải và cài đặt bản cập nhật mới trực tiếp trên nền game (có thanh % và chế độ chạy ngầm, không mở trình duyệt)"
   ]
  }
 }
