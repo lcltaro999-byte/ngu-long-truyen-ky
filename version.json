@@ -1,28 +1,30 @@
 {
  "web": {
-  "version": "1.8.0",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.8.0.zip",
-  "minApk": 9,
-  "checksum": "4e00f8caeba6bc109ff1acf46588fa0f80ac32aa0e086e8d638a6c1ac20cce13",
+  "version": "1.9.0",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.9.0.zip",
+  "minApk": 10,
+  "checksum": "58403de8445a5f139209f13b950c5ef82992f55a308ab2bed98149907f99fba8",
   "notes": [
-   "Giao diện mới gọn đẹp & đồng bộ cho Đấu Trường, Ngư Điển, Trang Bị, Cửa Hàng và Lai Cá",
-   "Trang Bị kiểu RPG trực quan: so sánh tăng/giảm Lực chiến trực tiếp & nút Mặc nhanh tối ưu",
-   "Lai Cá Cảnh nổi trên nền hồ 3D: lọc nhanh Đực/Cái & nút Ghép nhanh cặp hiếm nhất",
-   "Cửa Hàng 6 tab thoáng gọn (mở rương x5, lọc cá cảnh) & Ngư Điển chia 3 tab có Nhận tất cả"
+   "Làm mới toàn bộ icon 2.5D, thanh Hub nổi cân đối phía dưới và giao diện Cài đặt, Đăng nhập / Đăng ký 2 cột",
+   "Tài khoản Chủ hồ & Đám mây: sao lưu hồ cá tự động và đồng bộ Bảng xếp hạng trực tuyến cùng người chơi khác",
+   "Bộ Chiến Giáp Robot mới (+35% chỉ số gốc, hào quang Điện Tử Cyan) độc quyền chỉ rớt khi Đánh Boss kèm Xem trước phần thưởng",
+   "31 Tuyệt kỹ riêng cho từng Ngư chiến: bảng Cut-in xuất chiêu hiện tên kỹ năng cực ngầu, hiệu ứng 3D nâng cấp & nhạc Đấu Trường mới",
+   "Tổng hợp Hồ cá & Thả cá nhanh nhiều con cùng lúc, thêm nút Bỏ qua chiến đấu nhanh sau lượt đánh đầu tiên"
   ],
   "date": "2026-12-10"
  },
  "apk": {
-  "code": 9,
-  "name": "1.8",
+  "code": 10,
+  "name": "1.9",
   "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/Ngu-Long.apk",
   "size": "11 MB",
   "force": false,
   "notes": [
-   "Giao diện mới gọn đẹp & đồng bộ cho Đấu Trường, Ngư Điển, Trang Bị, Cửa Hàng và Lai Cá",
-   "Trang Bị kiểu RPG trực quan: so sánh tăng/giảm Lực chiến trực tiếp & nút Mặc nhanh tối ưu",
-   "Lai Cá Cảnh nổi trên nền hồ 3D: lọc nhanh Đực/Cái & nút Ghép nhanh cặp hiếm nhất",
-   "Cửa Hàng 6 tab thoáng gọn (mở rương x5, lọc cá cảnh) & Ngư Điển chia 3 tab có Nhận tất cả"
+   "Làm mới toàn bộ icon 2.5D, thanh Hub nổi cân đối phía dưới và giao diện Cài đặt, Đăng nhập / Đăng ký 2 cột",
+   "Tài khoản Chủ hồ & Đám mây: sao lưu hồ cá tự động và đồng bộ Bảng xếp hạng trực tuyến cùng người chơi khác",
+   "Bộ Chiến Giáp Robot mới (+35% chỉ số gốc, hào quang Điện Tử Cyan) độc quyền chỉ rớt khi Đánh Boss kèm Xem trước phần thưởng",
+   "31 Tuyệt kỹ riêng cho từng Ngư chiến: bảng Cut-in xuất chiêu hiện tên kỹ năng cực ngầu, hiệu ứng 3D nâng cấp & nhạc Đấu Trường mới",
+   "Tổng hợp Hồ cá & Thả cá nhanh nhiều con cùng lúc, thêm nút Bỏ qua chiến đấu nhanh sau lượt đánh đầu tiên"
   ]
  }
 }
