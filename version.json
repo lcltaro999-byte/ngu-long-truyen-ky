@@ -1,26 +1,28 @@
 {
  "web": {
-  "version": "1.5.6",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.5.6.zip",
-  "minApk": 6,
-  "checksum": "95f7eddf874bf1e3ed3152b81c02f63b03a636d2ee08d51b3797ebbbe9fd4005",
+  "version": "1.6.0",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.6.0.zip",
+  "minApk": 7,
+  "checksum": "40f879b42f2b9d73e0273657859a05b45e5c0df5ea225f58bece892e809d10c6",
   "notes": [
-   "Lực chiến: mỗi cá và cả đội có chỉ số Lực chiến, hiện trên thanh trên cùng",
-   "Bảng xếp hạng Lực chiến đội 31 Chủ hồ và 7 mốc thưởng Lực chiến",
-   "Cánh Hải Vương: cánh hiếm +30% Công, Thủ, Máu, dùng 7 ngày",
-   "Nhận cánh ở Đấu Trường: đổi 150 Huy chương, quà bậc Hoàng Kim, Hải Vương và mốc Lực chiến"
+   "Phông nền 3D mới: Tây Đô Cần Thơ (Cầu Cần Thơ, Chợ nổi Cái Răng, sen Bến Ninh Kiều)",
+   "Ngư chiến lột xác cơ bắp, dữ dội & bộ 5 Trang bị cơ khí phản lực Mecha 3D",
+   "Đấu Trường mở Bảng xếp hạng mượt tức thì, không còn khựng lần đầu",
+   "Sửa tràn màn hình Android, thu gọn popup Điểm danh 7 ngày và cân đối thanh HUD"
   ],
-  "date": "2026-12-09"
+  "date": "2026-12-10"
  },
  "apk": {
-  "code": 6,
-  "name": "1.5",
+  "code": 7,
+  "name": "1.6",
   "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/Ngu-Long.apk",
-  "size": "8 MB",
+  "size": "11 MB",
   "force": false,
   "notes": [
-   "Icon game mới đẹp hơn",
-   "Màn hình chờ khi vào game: logo, thanh tải và mẹo chơi"
+   "Phông nền 3D mới: Tây Đô Cần Thơ (Cầu Cần Thơ, Chợ nổi Cái Răng, sen Bến Ninh Kiều)",
+   "Ngư chiến lột xác cơ bắp, dữ dội & bộ 5 Trang bị cơ khí phản lực Mecha 3D",
+   "Đấu Trường mở Bảng xếp hạng mượt tức thì, không còn khựng lần đầu",
+   "Sửa tràn màn hình Android, thu gọn popup Điểm danh 7 ngày và cân đối thanh HUD"
   ]
  }
 }
