@@ -1,26 +1,30 @@
 {
  "web": {
-  "version": "1.12.1",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.12.1.zip",
-  "minApk": 13,
-  "checksum": "a6eb4eaaccd75a5cfe64206d00609d47b550c0a81ff6f66665b9534fbc10b5ea",
+  "version": "1.17.0",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.17.0.zip",
+  "minApk": 18,
+  "checksum": "7e71ba852bbc14b1eb6ad444ba6a30523da364da1a3596a2e807456ae8ba2613",
   "notes": [
-   "Hiển thị đầy đủ nút Cài đặt trên thanh HUD điện thoại màn hình ngang",
-   "Nâng cấp icon Sự kiện Tết 2027 rực rỡ với đèn lồng hoàng kim, sao pháo và dải băng vàng nổi bật"
+   "Thêm Hồ cá thứ 2 (Hồ 1 - Hồ 2): nhân đôi sức chứa 52 cá, chuyển cá & phông nền riêng",
+   "Mở bán 4 Phông nền 3D mới: Thất Sơn An Giang, Cổ Chiên Vĩnh Long, Đất Mũi Cà Mau, Đảo Ngọc Phú Quốc",
+   "Thêm 3 Boss Hải Quái 3D mới (Rùa Thần, Mực Khổng Lồ, Bạch Tuộc Chúa), nâng cấp Tháp Thủy Thần & màn hình Nhận thưởng 3 sao",
+   "Nâng cấp Mở Rương Đồ 2x2, Popup Khai Mở RPG, Linh Thú 2.0 và hiện vòng sáng hào quang đủ bộ trong mục Trang bị",
+   "Tối ưu hiệu năng 60 FPS trên điện thoại: lưu cache ảnh 3D IndexedDB, vào game & mở mọi tính năng mượt tức thì"
   ],
   "date": "2026-12-10"
  },
  "apk": {
-  "code": 13,
-  "name": "1.12",
+  "code": 18,
+  "name": "1.17",
   "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/Ngu-Long.apk",
   "size": "13 MB",
   "force": false,
   "notes": [
-   "Sửa thanh HUD phía trên cân đối trên màn hình ngang điện thoại, không bị che số",
-   "Thu gọn giao diện Lai cá và Lò ấp, hiển thị đầy đủ bảng tỉ lệ cá",
-   "Tích hợp đăng nhập và liên kết tài khoản Google trực tiếp trong game Android",
-   "Thêm nút chỉ dẫn cuộn xuống xem Kỹ năng & Thao tác trong thẻ thông tin cá"
+   "Thêm Hồ cá thứ 2 (Hồ 1 - Hồ 2): nhân đôi sức chứa 52 cá, chuyển cá & phông nền riêng",
+   "Mở bán 4 Phông nền 3D mới: Thất Sơn An Giang, Cổ Chiên Vĩnh Long, Đất Mũi Cà Mau, Đảo Ngọc Phú Quốc",
+   "Thêm 3 Boss Hải Quái 3D mới (Rùa Thần, Mực Khổng Lồ, Bạch Tuộc Chúa), nâng cấp Tháp Thủy Thần & màn hình Nhận thưởng 3 sao",
+   "Nâng cấp Mở Rương Đồ 2x2, Popup Khai Mở RPG, Linh Thú 2.0 và hiện vòng sáng hào quang đủ bộ trong mục Trang bị",
+   "Tối ưu hiệu năng 60 FPS trên điện thoại: lưu cache ảnh 3D IndexedDB, vào game & mở mọi tính năng mượt tức thì"
   ]
  }
 }
