@@ -78,8 +78,17 @@
         idToken: gCred?.idToken || '',
         firebaseIdToken: fbTk,
       });
-    } catch {
-      msg.textContent = 'Chạm nút bên dưới để mở cửa sổ đăng nhập Google:';
+    } catch (err) {
+      const code = String(err?.code || err?.message || '');
+      if (code.includes('popup-blocked')) {
+        msg.textContent = 'Chạm nút bên dưới để mở cửa sổ đăng nhập Google:';
+        btn.textContent = 'Chọn tài khoản Google';
+        btn.onclick = runOAuth;
+      } else {
+        msg.textContent = 'Bản APK mới (v1.12+) đã hỗ trợ mở trực tiếp tài khoản Google của máy ngay trong game mà không cần trình duyệt ngoài. Hãy cập nhật APK mới nhất trong mục Cài đặt!';
+        btn.textContent = 'Quay lại game';
+        btn.onclick = () => { location.href = 'vn.zeldaphone.ngulong://google-auth?cancelled=1'; };
+      }
       btn.style.display = 'inline-block';
     }
   }

@@ -1,30 +1,28 @@
 {
  "web": {
-  "version": "1.11.0",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.11.0.zip",
-  "minApk": 12,
-  "checksum": "8e5cc66d76d63f89e98b9fd85691cb94420330cf2abe8666e63cf0b442bdbecc",
+  "version": "1.12.0",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.12.0.zip",
+  "minApk": 13,
+  "checksum": "c918a72da60db6baa347e8422292acb7a8686f93f9b1f301c180a6fc74163964",
   "notes": [
-   "Sự kiện Tết Đinh Mùi 2027 (đếm ngược 30 ngày): săn 5 vật phẩm Tết đổi Phông nền Tết 2027 (+10% mọi chỉ số), Bộ Giáp Kim Xuân Tết & Cánh Bướm Ngày Tết 3D (+38% chỉ số vĩnh viễn)",
-   "Code quà TRAINGHIEM đặc biệt + Nhạc nền Hải Khúc Nắng Sớm mới kèm mục chọn 4 bản nhạc Hồ cá trong Cài đặt",
-   "Kết bạn qua Đấu Trường & Mã ID Game (NL-xxxxxx): ghé thăm hồ bạn bè giúp giảm 15 phút ấp trứng và trộm vàng đáy hồ mỗi ngày",
-   "Đăng nhập & Liên kết Google OAuth 2.0 thật sự (lấy ảnh đại diện, tên & Gmail xác thực) + Nâng cấp thẻ thông tin cá RPG, Lò Lai & Cường hóa",
-   "Hào quang lụa sáng tự nhiên khi mặc đủ bộ 5/5, hoạt ảnh cánh bướm & hoa Mai/Đào 3D riêng cho trang bị Tết, cân chỉnh kích cỡ Linh thú gọn đẹp"
+   "Sửa thanh HUD phía trên cân đối trên màn hình ngang điện thoại, không bị che số",
+   "Thu gọn giao diện Lai cá và Lò ấp, hiển thị đầy đủ bảng tỉ lệ cá",
+   "Tích hợp đăng nhập và liên kết tài khoản Google trực tiếp trong game Android",
+   "Thêm nút chỉ dẫn cuộn xuống xem Kỹ năng & Thao tác trong thẻ thông tin cá"
   ],
   "date": "2026-12-10"
  },
  "apk": {
-  "code": 12,
-  "name": "1.11",
+  "code": 13,
+  "name": "1.12",
   "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/Ngu-Long.apk",
   "size": "13 MB",
   "force": false,
   "notes": [
-   "Sự kiện Tết Đinh Mùi 2027 (đếm ngược 30 ngày): săn 5 vật phẩm Tết đổi Phông nền Tết 2027 (+10% mọi chỉ số), Bộ Giáp Kim Xuân Tết & Cánh Bướm Ngày Tết 3D (+38% chỉ số vĩnh viễn)",
-   "Code quà TRAINGHIEM đặc biệt + Nhạc nền Hải Khúc Nắng Sớm mới kèm mục chọn 4 bản nhạc Hồ cá trong Cài đặt",
-   "Kết bạn qua Đấu Trường & Mã ID Game (NL-xxxxxx): ghé thăm hồ bạn bè giúp giảm 15 phút ấp trứng và trộm vàng đáy hồ mỗi ngày",
-   "Đăng nhập & Liên kết Google OAuth 2.0 thật sự (lấy ảnh đại diện, tên & Gmail xác thực) + Nâng cấp thẻ thông tin cá RPG, Lò Lai & Cường hóa",
-   "Hào quang lụa sáng tự nhiên khi mặc đủ bộ 5/5, hoạt ảnh cánh bướm & hoa Mai/Đào 3D riêng cho trang bị Tết, cân chỉnh kích cỡ Linh thú gọn đẹp"
+   "Sửa thanh HUD phía trên cân đối trên màn hình ngang điện thoại, không bị che số",
+   "Thu gọn giao diện Lai cá và Lò ấp, hiển thị đầy đủ bảng tỉ lệ cá",
+   "Tích hợp đăng nhập và liên kết tài khoản Google trực tiếp trong game Android",
+   "Thêm nút chỉ dẫn cuộn xuống xem Kỹ năng & Thao tác trong thẻ thông tin cá"
   ]
  }
 }
