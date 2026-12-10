@@ -1,24 +1,28 @@
 {
  "web": {
-  "version": "1.7.0",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.7.0.zip",
-  "minApk": 8,
-  "checksum": "a5e46d6b7ea860ac323e6256606289f2c600725abb52a318a1522cf29b0e910a",
+  "version": "1.8.0",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.8.0.zip",
+  "minApk": 9,
+  "checksum": "4e00f8caeba6bc109ff1acf46588fa0f80ac32aa0e086e8d638a6c1ac20cce13",
   "notes": [
-   "Sửa lỗi thanh đen phía trên màn hình Android, hiển thị tràn viền toàn màn hình",
-   "Tải và cài đặt bản cập nhật mới trực tiếp trên nền game (có thanh % và chế độ chạy ngầm, không mở trình duyệt)"
+   "Giao diện mới gọn đẹp & đồng bộ cho Đấu Trường, Ngư Điển, Trang Bị, Cửa Hàng và Lai Cá",
+   "Trang Bị kiểu RPG trực quan: so sánh tăng/giảm Lực chiến trực tiếp & nút Mặc nhanh tối ưu",
+   "Lai Cá Cảnh nổi trên nền hồ 3D: lọc nhanh Đực/Cái & nút Ghép nhanh cặp hiếm nhất",
+   "Cửa Hàng 6 tab thoáng gọn (mở rương x5, lọc cá cảnh) & Ngư Điển chia 3 tab có Nhận tất cả"
   ],
   "date": "2026-12-10"
  },
  "apk": {
-  "code": 8,
-  "name": "1.7",
+  "code": 9,
+  "name": "1.8",
   "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/Ngu-Long.apk",
   "size": "11 MB",
   "force": false,
   "notes": [
-   "Sửa lỗi thanh đen phía trên màn hình Android, hiển thị tràn viền toàn màn hình",
-   "Tải và cài đặt bản cập nhật mới trực tiếp trên nền game (có thanh % và chế độ chạy ngầm, không mở trình duyệt)"
+   "Giao diện mới gọn đẹp & đồng bộ cho Đấu Trường, Ngư Điển, Trang Bị, Cửa Hàng và Lai Cá",
+   "Trang Bị kiểu RPG trực quan: so sánh tăng/giảm Lực chiến trực tiếp & nút Mặc nhanh tối ưu",
+   "Lai Cá Cảnh nổi trên nền hồ 3D: lọc nhanh Đực/Cái & nút Ghép nhanh cặp hiếm nhất",
+   "Cửa Hàng 6 tab thoáng gọn (mở rương x5, lọc cá cảnh) & Ngư Điển chia 3 tab có Nhận tất cả"
   ]
  }
 }
