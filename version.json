@@ -1,30 +1,28 @@
 {
  "web": {
-  "version": "1.17.0",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.17.0.zip",
-  "minApk": 18,
-  "checksum": "7e71ba852bbc14b1eb6ad444ba6a30523da364da1a3596a2e807456ae8ba2613",
+  "version": "1.18.0",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.18.0.zip",
+  "minApk": 19,
+  "checksum": "022d5daed05c828f184adaddec226869639119b5957d984ce6f67a8da3100680",
   "notes": [
-   "Thêm Hồ cá thứ 2 (Hồ 1 - Hồ 2): nhân đôi sức chứa 52 cá, chuyển cá & phông nền riêng",
-   "Mở bán 4 Phông nền 3D mới: Thất Sơn An Giang, Cổ Chiên Vĩnh Long, Đất Mũi Cà Mau, Đảo Ngọc Phú Quốc",
-   "Thêm 3 Boss Hải Quái 3D mới (Rùa Thần, Mực Khổng Lồ, Bạch Tuộc Chúa), nâng cấp Tháp Thủy Thần & màn hình Nhận thưởng 3 sao",
-   "Nâng cấp Mở Rương Đồ 2x2, Popup Khai Mở RPG, Linh Thú 2.0 và hiện vòng sáng hào quang đủ bộ trong mục Trang bị",
-   "Tối ưu hiệu năng 60 FPS trên điện thoại: lưu cache ảnh 3D IndexedDB, vào game & mở mọi tính năng mượt tức thì"
+   "Đại tu 6 mẫu Ngư chiến 3D mới: Hải Long Chiến Giáp, Thiết Kình Cá Mập, Lôi Đao Kiếm Ngư, Cổ Thú Thiết Giáp, Ma Dực Cá Đuối & Hoàng Kim Phượng Vũ",
+   "Thiết kế lại Mũ vát khí động học ôm đầu, Giáp ôm thân và mắt chiến thần góc cạnh phát sáng cho toàn bộ 38 Ngư chiến",
+   "11 Binh khí 3D độc bản theo từng Bộ (Railgun kép, Đại Chùy, Long Thương Đèn Lồng, Đinh Ba Băng, Đại Đao Hỏa Long, Phương Thiên Kích, Lưỡi Hái Tử Tinh...)",
+   "Pháp bảo Bùa 3D bay lơ lửng phía trên sườn sau và 12 kiểu Cánh 3D riêng biệt cả khi mặc trên cá lẫn hình 3D trong túi đồ / mở rương / xem Boss"
   ],
-  "date": "2026-12-10"
+  "date": "2026-12-12"
  },
  "apk": {
-  "code": 18,
-  "name": "1.17",
+  "code": 19,
+  "name": "1.18",
   "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/Ngu-Long.apk",
   "size": "13 MB",
   "force": false,
   "notes": [
-   "Thêm Hồ cá thứ 2 (Hồ 1 - Hồ 2): nhân đôi sức chứa 52 cá, chuyển cá & phông nền riêng",
-   "Mở bán 4 Phông nền 3D mới: Thất Sơn An Giang, Cổ Chiên Vĩnh Long, Đất Mũi Cà Mau, Đảo Ngọc Phú Quốc",
-   "Thêm 3 Boss Hải Quái 3D mới (Rùa Thần, Mực Khổng Lồ, Bạch Tuộc Chúa), nâng cấp Tháp Thủy Thần & màn hình Nhận thưởng 3 sao",
-   "Nâng cấp Mở Rương Đồ 2x2, Popup Khai Mở RPG, Linh Thú 2.0 và hiện vòng sáng hào quang đủ bộ trong mục Trang bị",
-   "Tối ưu hiệu năng 60 FPS trên điện thoại: lưu cache ảnh 3D IndexedDB, vào game & mở mọi tính năng mượt tức thì"
+   "Đại tu 6 mẫu Ngư chiến 3D mới: Hải Long Chiến Giáp, Thiết Kình Cá Mập, Lôi Đao Kiếm Ngư, Cổ Thú Thiết Giáp, Ma Dực Cá Đuối & Hoàng Kim Phượng Vũ",
+   "Thiết kế lại Mũ vát khí động học ôm đầu, Giáp ôm thân và mắt chiến thần góc cạnh phát sáng cho toàn bộ 38 Ngư chiến",
+   "11 Binh khí 3D độc bản theo từng Bộ (Railgun kép, Đại Chùy, Long Thương Đèn Lồng, Đinh Ba Băng, Đại Đao Hỏa Long, Phương Thiên Kích, Lưỡi Hái Tử Tinh...)",
+   "Pháp bảo Bùa 3D bay lơ lửng phía trên sườn sau và 12 kiểu Cánh 3D riêng biệt cả khi mặc trên cá lẫn hình 3D trong túi đồ / mở rương / xem Boss"
   ]
  }
 }
