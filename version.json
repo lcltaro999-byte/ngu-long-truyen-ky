@@ -1,28 +1,30 @@
 {
  "web": {
-  "version": "1.18.0",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.18.0.zip",
-  "minApk": 19,
-  "checksum": "022d5daed05c828f184adaddec226869639119b5957d984ce6f67a8da3100680",
+  "version": "1.19.0",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.19.0.zip",
+  "minApk": 20,
+  "checksum": "7542c6285ca9501e055259e0a016038896f7d2fdd81e09918367428d643a9d50",
   "notes": [
-   "Đại tu 6 mẫu Ngư chiến 3D mới: Hải Long Chiến Giáp, Thiết Kình Cá Mập, Lôi Đao Kiếm Ngư, Cổ Thú Thiết Giáp, Ma Dực Cá Đuối & Hoàng Kim Phượng Vũ",
-   "Thiết kế lại Mũ vát khí động học ôm đầu, Giáp ôm thân và mắt chiến thần góc cạnh phát sáng cho toàn bộ 38 Ngư chiến",
-   "11 Binh khí 3D độc bản theo từng Bộ (Railgun kép, Đại Chùy, Long Thương Đèn Lồng, Đinh Ba Băng, Đại Đao Hỏa Long, Phương Thiên Kích, Lưỡi Hái Tử Tinh...)",
-   "Pháp bảo Bùa 3D bay lơ lửng phía trên sườn sau và 12 kiểu Cánh 3D riêng biệt cả khi mặc trên cá lẫn hình 3D trong túi đồ / mở rương / xem Boss"
+   "Đột Phá Sao (1★ → 5★) & Thức Tỉnh Thần Cách Ngư Chiến bằng Long Châu (+82% chỉ số, +25% Tuyệt kỹ, hồi sẵn Nộ & hào quang Thức Tỉnh)",
+   "Khảm Bảo Ngọc / Phù Văn 6 hệ vào Trang Bị (1–3 lỗ khảm, tháo miễn phí) & Ghép nhanh 3 viên → 1 viên cấp cao tới Lv.5",
+   "Viễn Chinh Đại Dương AFK: khay 3 hạm đội & hải đồ 5 vùng biển (15p → 12h), thưởng +15% mỗi cá dự bị săn Long Châu, Phù Văn & Rương Quý",
+   "Tự Trang Trí Thủy Cảnh 3D Trong Hồ: 10 tiểu cảnh 3D kéo thả trực tiếp trên đáy cát, xoay/đổi cỡ & cộng buff vĩnh viễn toàn hồ",
+   "Thanh phân loại Trang Bị 2 tầng hài hòa, nút Phân hủy toàn bộ 1 chạm & mở khóa đồ họa 3D độ phân giải gốc 1.5K siêu nét"
   ],
-  "date": "2026-12-12"
+  "date": "2026-12-13"
  },
  "apk": {
-  "code": 19,
-  "name": "1.18",
+  "code": 20,
+  "name": "1.19",
   "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/Ngu-Long.apk",
   "size": "13 MB",
   "force": false,
   "notes": [
-   "Đại tu 6 mẫu Ngư chiến 3D mới: Hải Long Chiến Giáp, Thiết Kình Cá Mập, Lôi Đao Kiếm Ngư, Cổ Thú Thiết Giáp, Ma Dực Cá Đuối & Hoàng Kim Phượng Vũ",
-   "Thiết kế lại Mũ vát khí động học ôm đầu, Giáp ôm thân và mắt chiến thần góc cạnh phát sáng cho toàn bộ 38 Ngư chiến",
-   "11 Binh khí 3D độc bản theo từng Bộ (Railgun kép, Đại Chùy, Long Thương Đèn Lồng, Đinh Ba Băng, Đại Đao Hỏa Long, Phương Thiên Kích, Lưỡi Hái Tử Tinh...)",
-   "Pháp bảo Bùa 3D bay lơ lửng phía trên sườn sau và 12 kiểu Cánh 3D riêng biệt cả khi mặc trên cá lẫn hình 3D trong túi đồ / mở rương / xem Boss"
+   "Đột Phá Sao (1★ → 5★) & Thức Tỉnh Thần Cách Ngư Chiến bằng Long Châu (+82% chỉ số, +25% Tuyệt kỹ, hồi sẵn Nộ & hào quang Thức Tỉnh)",
+   "Khảm Bảo Ngọc / Phù Văn 6 hệ vào Trang Bị (1–3 lỗ khảm, tháo miễn phí) & Ghép nhanh 3 viên → 1 viên cấp cao tới Lv.5",
+   "Viễn Chinh Đại Dương AFK: khay 3 hạm đội & hải đồ 5 vùng biển (15p → 12h), thưởng +15% mỗi cá dự bị săn Long Châu, Phù Văn & Rương Quý",
+   "Tự Trang Trí Thủy Cảnh 3D Trong Hồ: 10 tiểu cảnh 3D kéo thả trực tiếp trên đáy cát, xoay/đổi cỡ & cộng buff vĩnh viễn toàn hồ",
+   "Thanh phân loại Trang Bị 2 tầng hài hòa, nút Phân hủy toàn bộ 1 chạm & mở khóa đồ họa 3D độ phân giải gốc 1.5K siêu nét"
   ]
  }
 }

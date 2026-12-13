@@ -32,9 +32,38 @@
      "tet",
      "robot"
     ],
-    "bg": "tet2027"
+    "bg": "tet2027",
+    "coins": 120000,
+    "gems": 200,
+    "pearls": 320,
+    "food": {
+     "dan": 15
+    },
+    "runes": {
+     "ruby:1": 4,
+     "diamond:2": 2,
+     "topaz:2": 2
+    }
    },
-   "msg": "Gói Trải Nghiệm Đặc Biệt: 1 Ngư chiến Cực Hiếm Chí Tôn, 3 Ngư chiến Siêu Anh Hùng, trọn Bộ Giáp Tết Kim Xuân (kèm Cánh Bướm Ngày Tết), trọn Bộ Chiến Giáp Robot & Phông nền Tết 2027 (+10% mọi chỉ số)!"
+   "msg": "Gói Trải Nghiệm Đặc Biệt: 1 Ngư chiến Cực Hiếm Chí Tôn, 3 Ngư chiến Siêu Anh Hùng, Bộ Giáp Tết Kim Xuân, Bộ Chiến Giáp Robot, Phông nền Tết 2027 (+10%), +320 Long Châu & Phù Văn!"
+  },
+  "9d40e6649088325140b1981175f0f146cb0dd61e8d5f40bcd736807f0997e3bb": {
+   "r": {
+    "coins": 250000,
+    "gems": 350,
+    "pearls": 380,
+    "souls": 180,
+    "food": {
+     "dan": 25
+    },
+    "runes": {
+     "ruby:1": 4,
+     "sapphire:1": 3,
+     "diamond:2": 3,
+     "amethyst:2": 2
+    }
+   },
+   "msg": "Gói Thức Tỉnh & Phù Văn: +380 Long Châu, +250.000 Xu, +350 Ngọc, +25 Linh Đan & Bộ Bảo Ngọc Phù Văn để trải nghiệm Đột Phá 5 Sao & Thức Tỉnh Thần Cách!"
   }
  }
 }
