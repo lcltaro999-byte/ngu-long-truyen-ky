@@ -1,28 +1,30 @@
 {
  "web": {
-  "version": "1.19.1",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.19.1.zip",
-  "minApk": 20,
-  "checksum": "825202475e7a80651815c0b7c98c6ebc8d358e317a7521d349f3d55caeed89cb",
+  "version": "1.20.0",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.20.0.zip",
+  "minApk": 26,
+  "checksum": "6e29f8d1a0c780227499935bacd723bfa7f5639024ef02e712fd6cb1a13515aa",
   "notes": [
-   "Cửa hàng Phông nền Studio mới: khung xem lớn bên trái, xem thử hồ 3D & chọn dùng nhanh 1 chạm cho Hồ 1 / Hồ 2 cùng lưới 12 cảnh 4×3",
-   "Đại tu giao diện điện thoại ngang: căn tâm đối xứng mọi tính năng, cuộn cảm ứng mượt toàn bộ danh sách, gọn đẹp Sự kiện Tết 2027",
-   "Làm mới Bảng Lực Chiến, Đổi quà Danh Vọng 5×2, Cửa hàng Thức ăn 3×2 (mua nhanh ×5) & hiển thị trọn vẹn chi tiết Cánh trong Trang bị"
+   "Đại tu 38 Ngư Chiến 3D (6 mẫu hình thể săn mồi & thần thoại mới + hiệu ứng hào quang riêng)",
+   "Đại tu toàn bộ 10 Bộ Trang Bị & Đôi Cánh 3D Studio PBR (Mũ mỏ đại bàng mắt sáng, Giáp trụ cầu vai khắc chữ Z 24K, Đại kích 2 vòng cổ ngữ, Bùa tinh bàn & Đôi cánh cơ khí năng lượng)",
+   "Phòng Trưng Bày Chiến Giáp 3D thời gian thực (60 FPS · 1.5K DPR 3): xoay 360° & soi cận cảnh từng món của cả 10 Bộ Thần Thoại",
+   "Hoạt ảnh VFX đòn đánh & Tuyệt kỹ mới thiết kế bằng Gemini (Vệt chém thủy kim, Long trảo bạo kích, Pháp trận chữ Z, Phượng Hoàng Lửa, Gai Băng, Sấm Trời, Lục Diệm & Nguyệt Thực)",
+   "Bộ âm thanh cá giao chiến & tuyệt kỹ mới tạo bằng ElevenLabs phát mượt 0ms độ trễ qua WebAudio + tối ưu đối xứng giao diện ngang, thanh chọn cá mặc đồ & bảng kết quả trận"
   ],
-  "date": "2026-12-13"
+  "date": "2026-12-14"
  },
  "apk": {
-  "code": 20,
-  "name": "1.19",
+  "code": 26,
+  "name": "1.20",
   "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/Ngu-Long.apk",
-  "size": "13 MB",
+  "size": "14 MB",
   "force": false,
   "notes": [
-   "Đột Phá Sao (1★ → 5★) & Thức Tỉnh Thần Cách Ngư Chiến bằng Long Châu (+82% chỉ số, +25% Tuyệt kỹ, hồi sẵn Nộ & hào quang Thức Tỉnh)",
-   "Khảm Bảo Ngọc / Phù Văn 6 hệ vào Trang Bị (1–3 lỗ khảm, tháo miễn phí) & Ghép nhanh 3 viên → 1 viên cấp cao tới Lv.5",
-   "Viễn Chinh Đại Dương AFK: khay 3 hạm đội & hải đồ 5 vùng biển (15p → 12h), thưởng +15% mỗi cá dự bị săn Long Châu, Phù Văn & Rương Quý",
-   "Tự Trang Trí Thủy Cảnh 3D Trong Hồ: 10 tiểu cảnh 3D kéo thả trực tiếp trên đáy cát, xoay/đổi cỡ & cộng buff vĩnh viễn toàn hồ",
-   "Thanh phân loại Trang Bị 2 tầng hài hòa, nút Phân hủy toàn bộ 1 chạm & mở khóa đồ họa 3D độ phân giải gốc 1.5K siêu nét"
+   "Đại tu 38 Ngư Chiến 3D (6 mẫu hình thể săn mồi & thần thoại mới + hiệu ứng hào quang riêng)",
+   "Đại tu toàn bộ 10 Bộ Trang Bị & Đôi Cánh 3D Studio PBR (Mũ mỏ đại bàng mắt sáng, Giáp trụ cầu vai khắc chữ Z 24K, Đại kích 2 vòng cổ ngữ, Bùa tinh bàn & Đôi cánh cơ khí năng lượng)",
+   "Phòng Trưng Bày Chiến Giáp 3D thời gian thực (60 FPS · 1.5K DPR 3): xoay 360° & soi cận cảnh từng món của cả 10 Bộ Thần Thoại",
+   "Hoạt ảnh VFX đòn đánh & Tuyệt kỹ mới thiết kế bằng Gemini (Vệt chém thủy kim, Long trảo bạo kích, Pháp trận chữ Z, Phượng Hoàng Lửa, Gai Băng, Sấm Trời, Lục Diệm & Nguyệt Thực)",
+   "Bộ âm thanh cá giao chiến & tuyệt kỹ mới tạo bằng ElevenLabs phát mượt 0ms độ trễ qua WebAudio + tối ưu đối xứng giao diện ngang, thanh chọn cá mặc đồ & bảng kết quả trận"
   ]
  }
 }
