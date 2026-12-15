@@ -1,30 +1,30 @@
 {
  "web": {
-  "version": "1.20.0",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.20.0.zip",
-  "minApk": 26,
-  "checksum": "6e29f8d1a0c780227499935bacd723bfa7f5639024ef02e712fd6cb1a13515aa",
+  "version": "1.21.0",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.21.0.zip",
+  "minApk": 27,
+  "checksum": "8243c8e1214654bcfc2ae013e77ac24406b4b51541e37a80f82ebd6633e9011f",
   "notes": [
-   "Đại tu 38 Ngư Chiến 3D (6 mẫu hình thể săn mồi & thần thoại mới + hiệu ứng hào quang riêng)",
-   "Đại tu toàn bộ 10 Bộ Trang Bị & Đôi Cánh 3D Studio PBR (Mũ mỏ đại bàng mắt sáng, Giáp trụ cầu vai khắc chữ Z 24K, Đại kích 2 vòng cổ ngữ, Bùa tinh bàn & Đôi cánh cơ khí năng lượng)",
-   "Phòng Trưng Bày Chiến Giáp 3D thời gian thực (60 FPS · 1.5K DPR 3): xoay 360° & soi cận cảnh từng món của cả 10 Bộ Thần Thoại",
-   "Hoạt ảnh VFX đòn đánh & Tuyệt kỹ mới thiết kế bằng Gemini (Vệt chém thủy kim, Long trảo bạo kích, Pháp trận chữ Z, Phượng Hoàng Lửa, Gai Băng, Sấm Trời, Lục Diệm & Nguyệt Thực)",
-   "Bộ âm thanh cá giao chiến & tuyệt kỹ mới tạo bằng ElevenLabs phát mượt 0ms độ trễ qua WebAudio + tối ưu đối xứng giao diện ngang, thanh chọn cá mặc đồ & bảng kết quả trận"
+   "Tách riêng Hồ Ngư Chiến (Chiến Trì 12 cá) độc lập với 2 Hồ Cá Cảnh + Đài & Điện Soái Kỳ Chiến Thần 3D truyền +15% KN đàn em",
+   "4 Đôi Cánh Bán Trong Suốt Gemini & Shader VFX Độc Bản (Bướm Mờ Ngày Tết, Quang Vũ Anh Hùng, Cơ Dực Lượng Tử Robot, Hắc Kim Hoàng Long Z)",
+   "Thêm 12 loài Cá cảnh Gemini mới (tổng 47 loài, có Cá Đuối Sao Đêm & Hải Long Lá Ngọc 3D) + đưa mục Cảnh 3D vào Cửa hàng",
+   "Buồng Lò Ấp Linh Khí mới, Ấp Nở Gacha giữ nguyên tại trang Lai cá, nút Bỏ trứng +150 xu, màn Tiến Hóa Hóa Rồng & Kho Báu Viễn Chinh sang trọng",
+   "Thêm 2 bản nhạc nền Gemini mới (Long Cung Huyền Vũ & Vũ Điệu San Hô Nắng Mới) kèm chọn Nhạc Mặc Định + tối ưu chuẩn màn hình ngang điện thoại"
   ],
-  "date": "2026-12-14"
+  "date": "2026-12-15"
  },
  "apk": {
-  "code": 26,
-  "name": "1.20",
+  "code": 27,
+  "name": "1.21",
   "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/Ngu-Long.apk",
-  "size": "14 MB",
+  "size": "17 MB",
   "force": false,
   "notes": [
-   "Đại tu 38 Ngư Chiến 3D (6 mẫu hình thể săn mồi & thần thoại mới + hiệu ứng hào quang riêng)",
-   "Đại tu toàn bộ 10 Bộ Trang Bị & Đôi Cánh 3D Studio PBR (Mũ mỏ đại bàng mắt sáng, Giáp trụ cầu vai khắc chữ Z 24K, Đại kích 2 vòng cổ ngữ, Bùa tinh bàn & Đôi cánh cơ khí năng lượng)",
-   "Phòng Trưng Bày Chiến Giáp 3D thời gian thực (60 FPS · 1.5K DPR 3): xoay 360° & soi cận cảnh từng món của cả 10 Bộ Thần Thoại",
-   "Hoạt ảnh VFX đòn đánh & Tuyệt kỹ mới thiết kế bằng Gemini (Vệt chém thủy kim, Long trảo bạo kích, Pháp trận chữ Z, Phượng Hoàng Lửa, Gai Băng, Sấm Trời, Lục Diệm & Nguyệt Thực)",
-   "Bộ âm thanh cá giao chiến & tuyệt kỹ mới tạo bằng ElevenLabs phát mượt 0ms độ trễ qua WebAudio + tối ưu đối xứng giao diện ngang, thanh chọn cá mặc đồ & bảng kết quả trận"
+   "Tách riêng Hồ Ngư Chiến (Chiến Trì 12 cá) độc lập với 2 Hồ Cá Cảnh + Đài & Điện Soái Kỳ Chiến Thần 3D truyền +15% KN đàn em",
+   "4 Đôi Cánh Bán Trong Suốt Gemini & Shader VFX Độc Bản (Bướm Mờ Ngày Tết, Quang Vũ Anh Hùng, Cơ Dực Lượng Tử Robot, Hắc Kim Hoàng Long Z)",
+   "Thêm 12 loài Cá cảnh Gemini mới (tổng 47 loài, có Cá Đuối Sao Đêm & Hải Long Lá Ngọc 3D) + đưa mục Cảnh 3D vào Cửa hàng",
+   "Buồng Lò Ấp Linh Khí mới, Ấp Nở Gacha giữ nguyên tại trang Lai cá, nút Bỏ trứng +150 xu, màn Tiến Hóa Hóa Rồng & Kho Báu Viễn Chinh sang trọng",
+   "Thêm 2 bản nhạc nền Gemini mới (Long Cung Huyền Vũ & Vũ Điệu San Hô Nắng Mới) kèm chọn Nhạc Mặc Định + tối ưu chuẩn màn hình ngang điện thoại"
   ]
  }
 }
