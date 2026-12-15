@@ -1,13 +1,12 @@
 {
  "web": {
-  "version": "1.21.1",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.21.1.zip",
+  "version": "1.21.2",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.21.2.zip",
   "minApk": 27,
-  "checksum": "4f9d2d79ed28c4063f842f374cecc57cf3c208bb97e2cf3caca5d9c09b83da0c",
+  "checksum": "1d3456bfc741b4cb98b193bf8efcf92de6f3d1120c28aa6a39b642ab2880f10e",
   "notes": [
-   "Sắp xếp thanh 7 danh mục Cửa hàng thành 2 tầng trực quan, hiển thị trọn từ Cá cảnh đến Cảnh 3D",
-   "Sửa dứt điểm lỗi vỡ khung thanh chú thích trong mục Rương đồ trên màn hình điện thoại",
-   "Mở khóa phân hủy nhận Tinh Hồn cho toàn bộ các loại Cánh (kể cả Cánh Ngày Tết, Cánh Anh Hùng & Cánh Hải Vương)"
+   "Sửa dứt điểm lỗi chớp nháy màn hình 1 nhịp khi bấm mở các mục tính năng (Cửa hàng, Trang bị, Lai cá, Đánh boss...)",
+   "Tách riêng bộ kết xuất ảnh thẻ 3D offscreen và tối ưu lớp phủ GPU mượt tức thì trên điện thoại"
   ],
   "date": "2026-12-15"
  },
