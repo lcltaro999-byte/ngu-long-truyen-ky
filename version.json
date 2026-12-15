@@ -1,15 +1,13 @@
 {
  "web": {
-  "version": "1.21.0",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.21.0.zip",
+  "version": "1.21.1",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.21.1.zip",
   "minApk": 27,
-  "checksum": "8243c8e1214654bcfc2ae013e77ac24406b4b51541e37a80f82ebd6633e9011f",
+  "checksum": "4f9d2d79ed28c4063f842f374cecc57cf3c208bb97e2cf3caca5d9c09b83da0c",
   "notes": [
-   "Tách riêng Hồ Ngư Chiến (Chiến Trì 12 cá) độc lập với 2 Hồ Cá Cảnh + Đài & Điện Soái Kỳ Chiến Thần 3D truyền +15% KN đàn em",
-   "4 Đôi Cánh Bán Trong Suốt Gemini & Shader VFX Độc Bản (Bướm Mờ Ngày Tết, Quang Vũ Anh Hùng, Cơ Dực Lượng Tử Robot, Hắc Kim Hoàng Long Z)",
-   "Thêm 12 loài Cá cảnh Gemini mới (tổng 47 loài, có Cá Đuối Sao Đêm & Hải Long Lá Ngọc 3D) + đưa mục Cảnh 3D vào Cửa hàng",
-   "Buồng Lò Ấp Linh Khí mới, Ấp Nở Gacha giữ nguyên tại trang Lai cá, nút Bỏ trứng +150 xu, màn Tiến Hóa Hóa Rồng & Kho Báu Viễn Chinh sang trọng",
-   "Thêm 2 bản nhạc nền Gemini mới (Long Cung Huyền Vũ & Vũ Điệu San Hô Nắng Mới) kèm chọn Nhạc Mặc Định + tối ưu chuẩn màn hình ngang điện thoại"
+   "Sắp xếp thanh 7 danh mục Cửa hàng thành 2 tầng trực quan, hiển thị trọn từ Cá cảnh đến Cảnh 3D",
+   "Sửa dứt điểm lỗi vỡ khung thanh chú thích trong mục Rương đồ trên màn hình điện thoại",
+   "Mở khóa phân hủy nhận Tinh Hồn cho toàn bộ các loại Cánh (kể cả Cánh Ngày Tết, Cánh Anh Hùng & Cánh Hải Vương)"
   ],
   "date": "2026-12-15"
  },
