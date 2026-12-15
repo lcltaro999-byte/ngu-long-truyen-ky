@@ -1,27 +1,26 @@
 {
  "web": {
-  "version": "1.21.2",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.21.2.zip",
-  "minApk": 27,
-  "checksum": "1d3456bfc741b4cb98b193bf8efcf92de6f3d1120c28aa6a39b642ab2880f10e",
+  "version": "1.22.0",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.22.0.zip",
+  "minApk": 28,
+  "checksum": "d966e6763eced6d3579f9e715090553a0d7682ba2ba53e33d9bf434e3cd35c82",
   "notes": [
-   "Sửa dứt điểm lỗi chớp nháy màn hình 1 nhịp khi bấm mở các mục tính năng (Cửa hàng, Trang bị, Lai cá, Đánh boss...)",
-   "Tách riêng bộ kết xuất ảnh thẻ 3D offscreen và tối ưu lớp phủ GPU mượt tức thì trên điện thoại"
+   "Boss Thế Giới Toàn Server: Hắc Minh Long Đế khạc biển lửa & Cửu Đầu Lôi Xà khớp xương 9 đầu phóng sấm sét, đua BXH nhận Vảy Thần Long",
+   "Đền Thần Khí Trấn Trận 3D trong mục Trang bị: 4 Thần Khí 1★→5★ có khói linh khí lấp lánh, cộng chỉ số cả đội & tung Đại Tuyệt Kỹ chung",
+   "Nâng cấp Điện Soái Kỳ Chiến Thần 3D, xếp gọn mục Linh thú trong Trang bị và tối ưu giới hạn tối đa 8 Ngư chiến"
   ],
   "date": "2026-12-15"
  },
  "apk": {
-  "code": 27,
-  "name": "1.21",
+  "code": 28,
+  "name": "1.22",
   "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/Ngu-Long.apk",
-  "size": "17 MB",
+  "size": "18 MB",
   "force": false,
   "notes": [
-   "Tách riêng Hồ Ngư Chiến (Chiến Trì 12 cá) độc lập với 2 Hồ Cá Cảnh + Đài & Điện Soái Kỳ Chiến Thần 3D truyền +15% KN đàn em",
-   "4 Đôi Cánh Bán Trong Suốt Gemini & Shader VFX Độc Bản (Bướm Mờ Ngày Tết, Quang Vũ Anh Hùng, Cơ Dực Lượng Tử Robot, Hắc Kim Hoàng Long Z)",
-   "Thêm 12 loài Cá cảnh Gemini mới (tổng 47 loài, có Cá Đuối Sao Đêm & Hải Long Lá Ngọc 3D) + đưa mục Cảnh 3D vào Cửa hàng",
-   "Buồng Lò Ấp Linh Khí mới, Ấp Nở Gacha giữ nguyên tại trang Lai cá, nút Bỏ trứng +150 xu, màn Tiến Hóa Hóa Rồng & Kho Báu Viễn Chinh sang trọng",
-   "Thêm 2 bản nhạc nền Gemini mới (Long Cung Huyền Vũ & Vũ Điệu San Hô Nắng Mới) kèm chọn Nhạc Mặc Định + tối ưu chuẩn màn hình ngang điện thoại"
+   "Boss Thế Giới Toàn Server: Hắc Minh Long Đế khạc biển lửa & Cửu Đầu Lôi Xà khớp xương 9 đầu phóng sấm sét, đua BXH nhận Vảy Thần Long",
+   "Đền Thần Khí Trấn Trận 3D trong mục Trang bị: 4 Thần Khí 1★→5★ có khói linh khí lấp lánh, cộng chỉ số cả đội & tung Đại Tuyệt Kỹ chung",
+   "Nâng cấp Điện Soái Kỳ Chiến Thần 3D, xếp gọn mục Linh thú trong Trang bị và tối ưu giới hạn tối đa 8 Ngư chiến"
   ]
  }
 }
