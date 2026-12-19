@@ -1,15 +1,15 @@
 {
  "web": {
-  "version": "1.22.0",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.22.0.zip",
+  "version": "1.22.1",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.22.1.zip",
   "minApk": 28,
-  "checksum": "d966e6763eced6d3579f9e715090553a0d7682ba2ba53e33d9bf434e3cd35c82",
+  "checksum": "9489fbaa53eab4008ce465ed2fe9ee6a397dc0d70130e440aa86ad0131c6bb91",
   "notes": [
-   "Boss Thế Giới Toàn Server: Hắc Minh Long Đế khạc biển lửa & Cửu Đầu Lôi Xà khớp xương 9 đầu phóng sấm sét, đua BXH nhận Vảy Thần Long",
-   "Đền Thần Khí Trấn Trận 3D trong mục Trang bị: 4 Thần Khí 1★→5★ có khói linh khí lấp lánh, cộng chỉ số cả đội & tung Đại Tuyệt Kỹ chung",
-   "Nâng cấp Điện Soái Kỳ Chiến Thần 3D, xếp gọn mục Linh thú trong Trang bị và tối ưu giới hạn tối đa 8 Ngư chiến"
+   "Cân bằng lại Xu và Ngọc: hồ cá có mốc xu mỗi ngày, điều chỉnh thưởng Viễn Chinh, Boss Thế Giới và đánh đảo lặp lại",
+   "Thêm Điểm Tuần trong Nhiệm vụ: làm nhiệm vụ mỗi ngày để mở 4 mốc quà lớn",
+   "Thêm Chợ Đêm trong Nhiệm vụ: 4 món mới mỗi ngày mua bằng Xu"
   ],
-  "date": "2026-12-15"
+  "date": "2026-12-19"
  },
  "apk": {
   "code": 28,
