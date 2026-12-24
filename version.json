@@ -1,9 +1,9 @@
 {
  "web": {
-  "version": "1.23.0",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.23.0.zip",
+  "version": "1.23.2",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.23.2.zip",
   "minApk": 28,
-  "checksum": "7246354a9eeec89de0b0db272b6a9d9bc06b1250f460d345b3c5040b79a3d3b3",
+  "checksum": "7b186efd9abe2accd31420e8169f23931661894efbc06649ab5ba4e3f43ddbc8",
   "notes": [
    "Làm mới toàn bộ hình ảnh: cá cảnh, Ngư chiến, trang bị, boss, hồ cá, phông nền và đấu trường",
    "Hiệu ứng ra đòn mới cho từng hệ, đánh boss mượt hơn trên điện thoại",
