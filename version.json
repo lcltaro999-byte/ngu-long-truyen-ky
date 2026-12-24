@@ -1,15 +1,16 @@
 {
  "web": {
-  "version": "1.22.1",
-  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.22.1.zip",
+  "version": "1.23.0",
+  "url": "https://raw.githubusercontent.com/lcltaro999-byte/ngu-long-truyen-ky/main/web/1.23.0.zip",
   "minApk": 28,
-  "checksum": "9489fbaa53eab4008ce465ed2fe9ee6a397dc0d70130e440aa86ad0131c6bb91",
+  "checksum": "7246354a9eeec89de0b0db272b6a9d9bc06b1250f460d345b3c5040b79a3d3b3",
   "notes": [
-   "Cân bằng lại Xu và Ngọc: hồ cá có mốc xu mỗi ngày, điều chỉnh thưởng Viễn Chinh, Boss Thế Giới và đánh đảo lặp lại",
-   "Thêm Điểm Tuần trong Nhiệm vụ: làm nhiệm vụ mỗi ngày để mở 4 mốc quà lớn",
-   "Thêm Chợ Đêm trong Nhiệm vụ: 4 món mới mỗi ngày mua bằng Xu"
+   "Làm mới toàn bộ hình ảnh: cá cảnh, Ngư chiến, trang bị, boss, hồ cá, phông nền và đấu trường",
+   "Hiệu ứng ra đòn mới cho từng hệ, đánh boss mượt hơn trên điện thoại",
+   "Ngư chiến có 6 món ăn riêng để lên cấp, kho mồi cũ được tặng thêm phần tương ứng",
+   "Cá cảnh ăn no sẽ nhả thêm 5–25% xu"
   ],
-  "date": "2026-12-19"
+  "date": "2026-12-24"
  },
  "apk": {
   "code": 28,
